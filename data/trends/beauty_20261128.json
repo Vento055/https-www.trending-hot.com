@@ -1,0 +1,530 @@
+{
+  "category": "beauty",
+  "fetch_date": "2026-11-28T17:22:43.880593+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "glass skin",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        21,
+        22,
+        24,
+        20,
+        19,
+        17,
+        17,
+        16,
+        19,
+        20,
+        16,
+        15,
+        17,
+        17,
+        16,
+        16,
+        16,
+        15,
+        15,
+        16,
+        16,
+        16,
+        17,
+        17,
+        15,
+        15,
+        15,
+        16,
+        18,
+        16
+      ],
+      "avg_interest": 24.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "korean beauty glass skin trend",
+            "value": 3000
+          },
+          {
+            "query": "cathy doll glass skin cream",
+            "value": 1150
+          },
+          {
+            "query": "essence milky glazed glass skin spray",
+            "value": 800
+          },
+          {
+            "query": "centella glass skin milk",
+            "value": 250
+          },
+          {
+            "query": "pat mcgrath glass skin setting spray",
+            "value": 190
+          },
+          {
+            "query": "glow and plump glass skin drops",
+            "value": 170
+          },
+          {
+            "query": "spongebob glass bones paper skin",
+            "value": 130
+          },
+          {
+            "query": "pat mcgrath glass skin",
+            "value": 130
+          },
+          {
+            "query": "lumielle glass skin exfoliant",
+            "value": 100
+          },
+          {
+            "query": "best products for glass skin",
+            "value": 80
+          }
+        ],
+        "top": [
+          {
+            "query": "glass skin cream",
+            "value": 100
+          },
+          {
+            "query": "glass skin serum",
+            "value": 80
+          },
+          {
+            "query": "korean glass skin",
+            "value": 74
+          },
+          {
+            "query": "glass skin mask",
+            "value": 74
+          },
+          {
+            "query": "what is glass skin",
+            "value": 58
+          },
+          {
+            "query": "glass skin facial",
+            "value": 46
+          },
+          {
+            "query": "loreal glass skin",
+            "value": 45
+          },
+          {
+            "query": "glass skin products",
+            "value": 40
+          },
+          {
+            "query": "glass skin moisturizer",
+            "value": 30
+          },
+          {
+            "query": "glass skin foundation",
+            "value": 27
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:22:17.498359+00:00"
+    },
+    {
+      "keyword": "nano hydroxyapatite toothpaste",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        40,
+        38,
+        22,
+        39,
+        31,
+        35,
+        32,
+        33,
+        31,
+        32,
+        42,
+        39,
+        27,
+        35,
+        29,
+        29,
+        34,
+        35,
+        36,
+        36,
+        35,
+        31,
+        31,
+        35,
+        34,
+        36,
+        35,
+        28,
+        34,
+        33
+      ],
+      "avg_interest": 40.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "boka nano hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 50
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 30
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 29
+          },
+          {
+            "query": "davids nano hydroxyapatite toothpaste",
+            "value": 24
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:22:23.757469+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        72,
+        0,
+        0,
+        0,
+        47,
+        0,
+        62,
+        0,
+        56,
+        65,
+        0,
+        0,
+        46,
+        47,
+        66,
+        44,
+        40,
+        39,
+        45,
+        42,
+        38,
+        46,
+        42,
+        40,
+        44,
+        38,
+        39,
+        28,
+        33,
+        32
+      ],
+      "avg_interest": 38.3,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "beet gummies benefits",
+            "value": 70
+          },
+          {
+            "query": "beet gummies reviews",
+            "value": 60
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 16
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 11
+          },
+          {
+            "query": "goli beet gummies",
+            "value": 8
+          },
+          {
+            "query": "beet gummies for blood pressure",
+            "value": 5
+          },
+          {
+            "query": "super beet gummies",
+            "value": 5
+          },
+          {
+            "query": "beet gummies reviews",
+            "value": 5
+          },
+          {
+            "query": "beet gummies walmart",
+            "value": 3
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:22:30.439968+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        35,
+        34,
+        34,
+        33,
+        34,
+        27,
+        32,
+        29,
+        29,
+        32,
+        25,
+        33,
+        23,
+        36,
+        35,
+        28,
+        31,
+        26,
+        26,
+        26,
+        27,
+        30,
+        25,
+        27,
+        27,
+        28,
+        22,
+        21,
+        23,
+        22
+      ],
+      "avg_interest": 35.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "pedifix toe spacers",
+            "value": 90
+          }
+        ],
+        "top": [
+          {
+            "query": "toe spacers bunions",
+            "value": 100
+          },
+          {
+            "query": "bunions",
+            "value": 98
+          },
+          {
+            "query": "toe shoes",
+            "value": 83
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 83
+          },
+          {
+            "query": "bunion",
+            "value": 83
+          },
+          {
+            "query": "best toe spacers",
+            "value": 82
+          },
+          {
+            "query": "gel toe spacers",
+            "value": 81
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 72
+          },
+          {
+            "query": "amazon toe spacers",
+            "value": 67
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 65
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:22:37.498730+00:00"
+    },
+    {
+      "keyword": "scalp serum",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        32,
+        35,
+        40,
+        41,
+        38,
+        32,
+        37,
+        36,
+        31,
+        35,
+        29,
+        27,
+        31,
+        29,
+        31,
+        31,
+        33,
+        30,
+        29,
+        29,
+        28,
+        30,
+        32,
+        35,
+        31,
+        29,
+        29,
+        29,
+        33,
+        28
+      ],
+      "avg_interest": 37.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "loreal oil erasing scalp serum",
+            "value": 300
+          },
+          {
+            "query": "epais scalp boosting ampoule",
+            "value": 190
+          },
+          {
+            "query": "seen restore scalp serum",
+            "value": 130
+          },
+          {
+            "query": "vegan boost scalp serum",
+            "value": 130
+          },
+          {
+            "query": "pilgrim 3% redensyl & 4% anagain advanced hair growth serum for dandruff-prone scalp",
+            "value": 120
+          },
+          {
+            "query": "biolage scalp sync oil balancing serum",
+            "value": 110
+          },
+          {
+            "query": "aromatica rosemary pdrn scalp serum",
+            "value": 100
+          },
+          {
+            "query": "loreal scalp serum",
+            "value": 70
+          },
+          {
+            "query": "rosemary pdrn scalp serum",
+            "value": 60
+          },
+          {
+            "query": "pdrn scalp serum",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "hair serum",
+            "value": 100
+          },
+          {
+            "query": "hair scalp serum",
+            "value": 97
+          },
+          {
+            "query": "hair growth serum",
+            "value": 23
+          },
+          {
+            "query": "hair growth scalp serum",
+            "value": 23
+          },
+          {
+            "query": "best scalp serum",
+            "value": 18
+          },
+          {
+            "query": "dry scalp serum",
+            "value": 17
+          },
+          {
+            "query": "scalp serum for hair growth",
+            "value": 15
+          },
+          {
+            "query": "ordinary scalp serum",
+            "value": 12
+          },
+          {
+            "query": "scalp serum for dry scalp",
+            "value": 12
+          },
+          {
+            "query": "kerastase serum",
+            "value": 11
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:22:43.880411+00:00"
+    }
+  ]
+}

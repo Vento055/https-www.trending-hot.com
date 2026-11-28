@@ -1,0 +1,382 @@
+{
+  "category": "tech",
+  "fetch_date": "2026-11-28T17:23:14.849573+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "ai coding agents",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        14,
+        9,
+        12,
+        9,
+        11,
+        9,
+        12,
+        8,
+        12,
+        12,
+        10,
+        9,
+        9,
+        12,
+        9,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        10,
+        9,
+        9,
+        10,
+        8,
+        9,
+        8,
+        9,
+        7
+      ],
+      "avg_interest": 18.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "best ai coding agents",
+            "value": 100
+          },
+          {
+            "query": "vibe coding",
+            "value": 20
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:22:54.927801+00:00"
+    },
+    {
+      "keyword": "webgpu",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        29,
+        24,
+        20,
+        20,
+        20,
+        17,
+        16,
+        17,
+        17,
+        16,
+        13,
+        17,
+        15,
+        15,
+        16,
+        14,
+        14,
+        16,
+        16,
+        15,
+        14,
+        16,
+        14,
+        14,
+        15,
+        15,
+        14,
+        14,
+        12,
+        13
+      ],
+      "avg_interest": 21.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "webgpu is switched on in this browser but it found no usable graphics adapter. check that hardware acceleration is on in the browser settings and the graphics driver is up to date. remote desktop and virtual machines often have no gpu for the browser.",
+            "value": 48900
+          },
+          {
+            "query": "your browser does not support webgpu",
+            "value": 750
+          },
+          {
+            "query": "webgpu firefox",
+            "value": 60
+          },
+          {
+            "query": "webgl vs webgpu",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "chrome webgpu",
+            "value": 100
+          },
+          {
+            "query": "webgpu support",
+            "value": 94
+          },
+          {
+            "query": "webgpu github",
+            "value": 67
+          },
+          {
+            "query": "webgpu firefox",
+            "value": 65
+          },
+          {
+            "query": "what is webgpu",
+            "value": 57
+          },
+          {
+            "query": "webgpu api",
+            "value": 39
+          },
+          {
+            "query": "webgpu test",
+            "value": 35
+          },
+          {
+            "query": "webgpu games",
+            "value": 34
+          },
+          {
+            "query": "safari webgpu",
+            "value": 31
+          },
+          {
+            "query": "webgl vs webgpu",
+            "value": 24
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:23:00.254257+00:00"
+    },
+    {
+      "keyword": "rust programming 2026",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        3,
+        2,
+        0,
+        4,
+        2,
+        2,
+        3,
+        0,
+        2
+      ],
+      "avg_interest": 4.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:23:05.081653+00:00"
+    },
+    {
+      "keyword": "htmx",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        13,
+        20,
+        0,
+        19,
+        17,
+        18,
+        17,
+        13,
+        0,
+        0,
+        15,
+        14,
+        10,
+        10,
+        10,
+        9,
+        10,
+        16,
+        15,
+        14,
+        13,
+        12,
+        10,
+        8,
+        12,
+        13,
+        13,
+        12,
+        12,
+        8
+      ],
+      "avg_interest": 19.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "hono htmx",
+            "value": 350
+          },
+          {
+            "query": "htmx 4.0",
+            "value": 300
+          },
+          {
+            "query": "htmx golang",
+            "value": 110
+          },
+          {
+            "query": "htmx vs react",
+            "value": 90
+          },
+          {
+            "query": "rust htmx",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "github htmx",
+            "value": 100
+          },
+          {
+            "query": "what is htmx",
+            "value": 86
+          },
+          {
+            "query": "htmx documentation",
+            "value": 84
+          },
+          {
+            "query": "django",
+            "value": 82
+          },
+          {
+            "query": "go htmx",
+            "value": 81
+          },
+          {
+            "query": "django htmx",
+            "value": 81
+          },
+          {
+            "query": "htmx form",
+            "value": 54
+          },
+          {
+            "query": "htmx python",
+            "value": 54
+          },
+          {
+            "query": "htmx golang",
+            "value": 50
+          },
+          {
+            "query": "htmx docs",
+            "value": 43
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:23:10.083521+00:00"
+    },
+    {
+      "keyword": "notion plugins",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        9,
+        8,
+        10,
+        8,
+        9,
+        7,
+        6,
+        6,
+        10,
+        8,
+        12,
+        7,
+        9,
+        0
+      ],
+      "avg_interest": 2.3,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-28T17:23:14.849426+00:00"
+    }
+  ]
+}
