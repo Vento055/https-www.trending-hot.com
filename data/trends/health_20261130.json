@@ -1,0 +1,349 @@
+{
+  "category": "health",
+  "fetch_date": "2026-11-30T22:02:42.614864+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        38,
+        42,
+        35,
+        36,
+        38,
+        36,
+        36,
+        38,
+        44,
+        44,
+        35,
+        35,
+        42,
+        37,
+        42,
+        39,
+        39,
+        40,
+        39,
+        35,
+        34,
+        39,
+        37,
+        40,
+        39,
+        33,
+        39,
+        40,
+        38,
+        35
+      ],
+      "avg_interest": 43.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:01:56.807825+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "HTTPSConnectionPool(host='trends.google.com', port=443): Read timed out. (read timeout=25)",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:02:26.690404+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:02:31.712348+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        33,
+        41,
+        35,
+        29,
+        28,
+        29,
+        32,
+        30,
+        32,
+        24,
+        31,
+        34,
+        26,
+        26,
+        25,
+        28,
+        28,
+        26,
+        28,
+        28,
+        28,
+        29,
+        28,
+        25,
+        24,
+        23,
+        25,
+        27,
+        28,
+        24
+      ],
+      "avg_interest": 40.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "dr teal's magnesium spray canada",
+            "value": 13700
+          },
+          {
+            "query": "betteryou magnesium oil body spray",
+            "value": 650
+          },
+          {
+            "query": "magnesium foot spray for sleep",
+            "value": 300
+          },
+          {
+            "query": "teals magnesium spray",
+            "value": 180
+          },
+          {
+            "query": "magnesium oil spray on feet",
+            "value": 100
+          },
+          {
+            "query": "magnesium spray voeten",
+            "value": 100
+          },
+          {
+            "query": "does magnesium spray help you sleep",
+            "value": 80
+          },
+          {
+            "query": "dr teal's magnesium spray",
+            "value": 80
+          },
+          {
+            "query": "better you magnesium spray",
+            "value": 50
+          },
+          {
+            "query": "magnesium spray for sleep",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "magnesium oil spray",
+            "value": 100
+          },
+          {
+            "query": "magnesium oil",
+            "value": 99
+          },
+          {
+            "query": "magnesium spray sleep",
+            "value": 71
+          },
+          {
+            "query": "teals magnesium spray",
+            "value": 63
+          },
+          {
+            "query": "magnesium glycinate spray",
+            "value": 48
+          },
+          {
+            "query": "magnesium glycinate",
+            "value": 48
+          },
+          {
+            "query": "magnesium body spray",
+            "value": 44
+          },
+          {
+            "query": "magnesium spray for sleep",
+            "value": 42
+          },
+          {
+            "query": "magnesium for sleep",
+            "value": 42
+          },
+          {
+            "query": "best magnesium spray",
+            "value": 37
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:02:37.266855+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        38,
+        45,
+        41,
+        37,
+        41,
+        32,
+        37,
+        45,
+        46,
+        43,
+        42,
+        47,
+        40,
+        43,
+        46,
+        39,
+        39,
+        40,
+        38,
+        33,
+        36,
+        42,
+        37,
+        39,
+        35,
+        30,
+        37,
+        43,
+        46,
+        39
+      ],
+      "avg_interest": 47.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "oxyshred creatine gummies",
+            "value": 250
+          },
+          {
+            "query": "oxyshred gummies",
+            "value": 250
+          },
+          {
+            "query": "oxyshred",
+            "value": 250
+          },
+          {
+            "query": "esn creatine gummies",
+            "value": 90
+          },
+          {
+            "query": "are creatine gummies as effective as powder",
+            "value": 70
+          },
+          {
+            "query": "creatine gummies chemist warehouse",
+            "value": 60
+          },
+          {
+            "query": "are creatine gummies as good as powder",
+            "value": 50
+          },
+          {
+            "query": "are creatine gummies effective",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "creatine monohydrate",
+            "value": 100
+          },
+          {
+            "query": "creatine monohydrate gummies",
+            "value": 100
+          },
+          {
+            "query": "best creatine gummies",
+            "value": 97
+          },
+          {
+            "query": "best creatine",
+            "value": 97
+          },
+          {
+            "query": "create gummies creatine",
+            "value": 85
+          },
+          {
+            "query": "create creatine",
+            "value": 85
+          },
+          {
+            "query": "create",
+            "value": 85
+          },
+          {
+            "query": "create gummies",
+            "value": 84
+          },
+          {
+            "query": "creatine powder",
+            "value": 74
+          },
+          {
+            "query": "omni",
+            "value": 55
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:02:42.614492+00:00"
+    }
+  ]
+}

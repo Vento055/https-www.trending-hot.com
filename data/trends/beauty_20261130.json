@@ -1,0 +1,571 @@
+{
+  "category": "beauty",
+  "fetch_date": "2026-11-30T21:59:13.612895+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "glass skin",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        24,
+        21,
+        19,
+        17,
+        17,
+        17,
+        20,
+        19,
+        17,
+        16,
+        17,
+        18,
+        17,
+        19,
+        19,
+        15,
+        16,
+        15,
+        16,
+        16,
+        18,
+        18,
+        16,
+        16,
+        16,
+        16,
+        19,
+        19,
+        19,
+        15
+      ],
+      "avg_interest": 24.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "korean beauty glass skin trend",
+            "value": 3350
+          },
+          {
+            "query": "cathy doll glass skin cream",
+            "value": 1350
+          },
+          {
+            "query": "essence milky glazed glass skin spray",
+            "value": 900
+          },
+          {
+            "query": "centella glass skin milk",
+            "value": 250
+          },
+          {
+            "query": "pat mcgrath glass skin setting spray",
+            "value": 250
+          },
+          {
+            "query": "glow and plump glass skin drops",
+            "value": 140
+          },
+          {
+            "query": "spongebob glass bones paper skin",
+            "value": 120
+          },
+          {
+            "query": "pat mcgrath glass skin",
+            "value": 90
+          },
+          {
+            "query": "biodance collagen mask",
+            "value": 90
+          },
+          {
+            "query": "best products for glass skin",
+            "value": 80
+          }
+        ],
+        "top": [
+          {
+            "query": "glass skin cream",
+            "value": 100
+          },
+          {
+            "query": "glass skin serum",
+            "value": 83
+          },
+          {
+            "query": "glass skin mask",
+            "value": 72
+          },
+          {
+            "query": "korean glass skin",
+            "value": 70
+          },
+          {
+            "query": "what is glass skin",
+            "value": 54
+          },
+          {
+            "query": "glass skin facial",
+            "value": 44
+          },
+          {
+            "query": "loreal glass skin",
+            "value": 43
+          },
+          {
+            "query": "loreal",
+            "value": 43
+          },
+          {
+            "query": "glass skin products",
+            "value": 39
+          },
+          {
+            "query": "glass skin moisturizer",
+            "value": 28
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T21:58:49.176881+00:00"
+    },
+    {
+      "keyword": "nano hydroxyapatite toothpaste",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        32,
+        40,
+        47,
+        36,
+        38,
+        31,
+        40,
+        33,
+        40,
+        41,
+        33,
+        37,
+        36,
+        36,
+        39,
+        38,
+        38,
+        39,
+        38,
+        33,
+        33,
+        38,
+        36,
+        38,
+        38,
+        31,
+        38,
+        40,
+        38,
+        35
+      ],
+      "avg_interest": 42.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "aarav toothpaste",
+            "value": 21200
+          },
+          {
+            "query": "holydeer nano hydroxyapatite toothpaste",
+            "value": 110
+          },
+          {
+            "query": "fluoride free toothpaste",
+            "value": 90
+          },
+          {
+            "query": "fluoride toothpaste",
+            "value": 40
+          },
+          {
+            "query": "toothpaste with hydroxyapatite",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "fluoride toothpaste",
+            "value": 100
+          },
+          {
+            "query": "toothpaste with hydroxyapatite",
+            "value": 94
+          },
+          {
+            "query": "boka",
+            "value": 83
+          },
+          {
+            "query": "boka toothpaste",
+            "value": 82
+          },
+          {
+            "query": "fluoride free toothpaste",
+            "value": 59
+          },
+          {
+            "query": "best hydroxyapatite toothpaste",
+            "value": 43
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 42
+          },
+          {
+            "query": "best toothpaste",
+            "value": 42
+          },
+          {
+            "query": "what is nano hydroxyapatite",
+            "value": 28
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 26
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T21:58:54.476926+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        45,
+        0,
+        0,
+        54,
+        46,
+        57,
+        58,
+        0,
+        0,
+        0,
+        59,
+        86,
+        63,
+        0,
+        44,
+        50,
+        48,
+        46,
+        51,
+        47,
+        45,
+        49,
+        43,
+        42,
+        31,
+        36,
+        46,
+        46,
+        45
+      ],
+      "avg_interest": 44.3,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "beet gummies benefits",
+            "value": 60
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet root",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 17
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 12
+          },
+          {
+            "query": "goli beet gummies",
+            "value": 8
+          },
+          {
+            "query": "beet root supplement",
+            "value": 7
+          },
+          {
+            "query": "beet gummies for blood pressure",
+            "value": 5
+          },
+          {
+            "query": "super beet gummies",
+            "value": 5
+          },
+          {
+            "query": "beet gummies walmart",
+            "value": 3
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T21:59:00.739072+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        27,
+        25,
+        30,
+        21,
+        26,
+        18,
+        29,
+        26,
+        22,
+        28,
+        21,
+        29,
+        28,
+        29,
+        31,
+        22,
+        21,
+        22,
+        22,
+        25,
+        20,
+        22,
+        22,
+        23,
+        18,
+        17,
+        20,
+        22,
+        24,
+        20
+      ],
+      "avg_interest": 28.9,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "pedifix toe spacers",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "toe spacers bunions",
+            "value": 100
+          },
+          {
+            "query": "best toe spacers",
+            "value": 85
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 81
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 73
+          },
+          {
+            "query": "amazon toe spacers",
+            "value": 64
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 60
+          },
+          {
+            "query": "correct toe spacers",
+            "value": 53
+          },
+          {
+            "query": "toe spacers benefits",
+            "value": 44
+          },
+          {
+            "query": "big toe spacers",
+            "value": 40
+          },
+          {
+            "query": "toe spacers for shoes",
+            "value": 36
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T21:59:07.384803+00:00"
+    },
+    {
+      "keyword": "scalp serum",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        43,
+        43,
+        39,
+        32,
+        39,
+        39,
+        34,
+        37,
+        30,
+        28,
+        33,
+        31,
+        32,
+        40,
+        36,
+        31,
+        29,
+        31,
+        31,
+        31,
+        33,
+        34,
+        30,
+        30,
+        30,
+        32,
+        33,
+        35,
+        38,
+        28
+      ],
+      "avg_interest": 39.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "loreal oil erasing scalp serum",
+            "value": 400
+          },
+          {
+            "query": "vegan boost scalp serum",
+            "value": 200
+          },
+          {
+            "query": "seen restore scalp serum",
+            "value": 130
+          },
+          {
+            "query": "aromatica rosemary pdrn scalp serum",
+            "value": 100
+          },
+          {
+            "query": "dove scalp hair therapy",
+            "value": 90
+          },
+          {
+            "query": "loreal scalp serum",
+            "value": 70
+          },
+          {
+            "query": "pdrn scalp serum",
+            "value": 50
+          },
+          {
+            "query": "rosemary pdrn scalp serum",
+            "value": 50
+          },
+          {
+            "query": "genesis scalp serum",
+            "value": 50
+          },
+          {
+            "query": "kerastase",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "hair scalp serum",
+            "value": 100
+          },
+          {
+            "query": "scalp hair growth serum",
+            "value": 23
+          },
+          {
+            "query": "best scalp serum",
+            "value": 18
+          },
+          {
+            "query": "dry scalp serum",
+            "value": 17
+          },
+          {
+            "query": "scalp serum for hair growth",
+            "value": 15
+          },
+          {
+            "query": "ordinary scalp serum",
+            "value": 12
+          },
+          {
+            "query": "scalp serum for dry scalp",
+            "value": 11
+          },
+          {
+            "query": "kerastase",
+            "value": 11
+          },
+          {
+            "query": "kerastase serum",
+            "value": 11
+          },
+          {
+            "query": "kerastase scalp serum",
+            "value": 11
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T21:59:13.612553+00:00"
+    }
+  ]
+}

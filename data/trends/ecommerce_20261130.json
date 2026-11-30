@@ -1,0 +1,387 @@
+{
+  "category": "ecommerce",
+  "fetch_date": "2026-11-30T22:00:49.069780+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "shopify ecosystem",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      "avg_interest": 1.2,
+      "peak_interest": 100,
+      "trend_direction": "rising",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:00:27.559015+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        3,
+        5,
+        4,
+        4,
+        5,
+        6,
+        4,
+        3,
+        6,
+        4,
+        5,
+        5,
+        5,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3
+      ],
+      "avg_interest": 10.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "digital side hustles",
+            "value": 650
+          },
+          {
+            "query": "interstate commerce act",
+            "value": 650
+          },
+          {
+            "query": "ai personal assistant",
+            "value": 550
+          },
+          {
+            "query": "tech gadgets 2025",
+            "value": 500
+          },
+          {
+            "query": "healthy cooking tools",
+            "value": 450
+          },
+          {
+            "query": "home fitness trends",
+            "value": 400
+          },
+          {
+            "query": "ai video generator",
+            "value": 250
+          },
+          {
+            "query": "influencer marketing trends",
+            "value": 190
+          },
+          {
+            "query": "what is social commerce",
+            "value": 110
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "social media commerce",
+            "value": 100
+          },
+          {
+            "query": "social media",
+            "value": 99
+          },
+          {
+            "query": "what is social commerce",
+            "value": 97
+          },
+          {
+            "query": "social commerce marketing",
+            "value": 70
+          },
+          {
+            "query": "social commerce trends",
+            "value": 69
+          },
+          {
+            "query": "social security",
+            "value": 51
+          },
+          {
+            "query": "social commerce instagram",
+            "value": 45
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 27
+          },
+          {
+            "query": "social media marketing",
+            "value": 26
+          },
+          {
+            "query": "social commerce platform",
+            "value": 24
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:00:34.397657+00:00"
+    },
+    {
+      "keyword": "cross border ecommerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      "avg_interest": 7.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:00:39.328555+00:00"
+    },
+    {
+      "keyword": "bnpl",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        16,
+        23,
+        21,
+        20,
+        27,
+        21,
+        19,
+        16,
+        25,
+        23,
+        21,
+        21,
+        20,
+        22,
+        17,
+        21,
+        21,
+        22,
+        24,
+        21,
+        17,
+        15,
+        21,
+        20,
+        21,
+        20,
+        19,
+        20,
+        16,
+        20
+      ],
+      "avg_interest": 25.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 93,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "bnpl ahmedabad post office",
+            "value": 9900
+          },
+          {
+            "query": "bnpl yogayog bhavan bo bpc",
+            "value": 250
+          },
+          {
+            "query": "bpc bnpl sp hub pbc kashmere gate",
+            "value": 200
+          },
+          {
+            "query": "bnpl full form in post office",
+            "value": 190
+          },
+          {
+            "query": "bengaluru gpo bnpl centre",
+            "value": 180
+          },
+          {
+            "query": "bnpl adalah",
+            "value": 140
+          },
+          {
+            "query": "bnpl hub anna road",
+            "value": 100
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 100
+          },
+          {
+            "query": "bnpl anna road",
+            "value": 90
+          },
+          {
+            "query": "jpmcb bnpl",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "what is bnpl",
+            "value": 100
+          },
+          {
+            "query": "bnpl payment",
+            "value": 53
+          },
+          {
+            "query": "bnpl meaning",
+            "value": 53
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 33
+          },
+          {
+            "query": "bnpl malaysia",
+            "value": 31
+          },
+          {
+            "query": "bnpl uk",
+            "value": 31
+          },
+          {
+            "query": "bnpl services",
+            "value": 30
+          },
+          {
+            "query": "bnpl apps",
+            "value": 30
+          },
+          {
+            "query": "bnpl loan",
+            "value": 28
+          },
+          {
+            "query": "bnpl account",
+            "value": 28
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:00:44.587328+00:00"
+    },
+    {
+      "keyword": "headless commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-11-30T22:00:49.069414+00:00"
+    }
+  ]
+}
