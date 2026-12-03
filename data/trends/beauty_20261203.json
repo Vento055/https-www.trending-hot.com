@@ -1,0 +1,380 @@
+{
+  "category": "beauty",
+  "fetch_date": "2026-12-03T10:59:55.948707+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "glass skin",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        17,
+        17,
+        17,
+        19,
+        19,
+        16,
+        15,
+        17,
+        17,
+        16,
+        19,
+        19,
+        16,
+        17,
+        17,
+        16,
+        17,
+        18,
+        17,
+        16,
+        15,
+        15,
+        16,
+        19,
+        18,
+        18,
+        16,
+        16,
+        14,
+        15
+      ],
+      "avg_interest": 23.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-03T10:59:32.495671+00:00"
+    },
+    {
+      "keyword": "nano hydroxyapatite toothpaste",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        33,
+        34,
+        32,
+        38,
+        34,
+        41,
+        40,
+        32,
+        38,
+        32,
+        35,
+        26,
+        28,
+        37,
+        43,
+        36,
+        32,
+        32,
+        35,
+        34,
+        36,
+        37,
+        30,
+        36,
+        39,
+        37,
+        38,
+        37,
+        30,
+        32
+      ],
+      "avg_interest": 40.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "holydeer nano hydroxyapatite toothpaste",
+            "value": 140
+          }
+        ],
+        "top": [
+          {
+            "query": "boka toothpaste",
+            "value": 100
+          },
+          {
+            "query": "boka",
+            "value": 100
+          },
+          {
+            "query": "best hydroxyapatite toothpaste",
+            "value": 54
+          },
+          {
+            "query": "best toothpaste",
+            "value": 54
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 54
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 33
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 30
+          },
+          {
+            "query": "davids nano hydroxyapatite toothpaste",
+            "value": 22
+          },
+          {
+            "query": "holydeer nano hydroxyapatite toothpaste",
+            "value": 14
+          },
+          {
+            "query": "nano hydroxyapatite toothpaste reddit",
+            "value": 11
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-03T10:59:39.420270+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        35,
+        49,
+        0,
+        0,
+        43,
+        0,
+        0,
+        0,
+        40,
+        44,
+        46,
+        0,
+        30,
+        34,
+        0,
+        29,
+        34,
+        31,
+        30,
+        32,
+        28,
+        29,
+        21,
+        24,
+        31,
+        31,
+        35,
+        34,
+        33,
+        34
+      ],
+      "avg_interest": 30.0,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-03T10:59:44.624911+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "bunions",
+            "value": 100
+          },
+          {
+            "query": "best toe spacers",
+            "value": 79
+          },
+          {
+            "query": "toe shoes",
+            "value": 79
+          },
+          {
+            "query": "bunion",
+            "value": 77
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 76
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 69
+          },
+          {
+            "query": "amazon toe spacers",
+            "value": 60
+          },
+          {
+            "query": "toe separators",
+            "value": 56
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 55
+          },
+          {
+            "query": "correct toe spacers",
+            "value": 52
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-03T10:59:49.805103+00:00"
+    },
+    {
+      "keyword": "scalp serum",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        33,
+        38,
+        37,
+        33,
+        35,
+        30,
+        27,
+        32,
+        31,
+        32,
+        39,
+        35,
+        34,
+        29,
+        34,
+        27,
+        31,
+        33,
+        34,
+        31,
+        30,
+        29,
+        30,
+        32,
+        34,
+        37,
+        32,
+        31,
+        27,
+        26
+      ],
+      "avg_interest": 37.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "loreal oil erasing scalp serum",
+            "value": 400
+          },
+          {
+            "query": "philip kingsley overnight scalp barrier serum",
+            "value": 110
+          },
+          {
+            "query": "vegan boost scalp serum",
+            "value": 100
+          },
+          {
+            "query": "loreal scalp serum",
+            "value": 70
+          },
+          {
+            "query": "pdrn scalp serum",
+            "value": 50
+          },
+          {
+            "query": "genesis scalp serum",
+            "value": 40
+          },
+          {
+            "query": "kerastase scalp serum",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "scalp hair serum",
+            "value": 100
+          },
+          {
+            "query": "hair growth scalp serum",
+            "value": 24
+          },
+          {
+            "query": "best scalp serum",
+            "value": 19
+          },
+          {
+            "query": "dry scalp serum",
+            "value": 17
+          },
+          {
+            "query": "scalp serum for hair growth",
+            "value": 15
+          },
+          {
+            "query": "ordinary scalp serum",
+            "value": 13
+          },
+          {
+            "query": "kerastase scalp serum",
+            "value": 12
+          },
+          {
+            "query": "scalp serum for dry scalp",
+            "value": 12
+          },
+          {
+            "query": "the ordinary scalp serum",
+            "value": 10
+          },
+          {
+            "query": "loreal scalp serum",
+            "value": 8
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-03T10:59:55.948353+00:00"
+    }
+  ]
+}
