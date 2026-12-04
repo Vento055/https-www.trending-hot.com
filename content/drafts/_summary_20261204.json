@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-04T17:44:04.375247+00:00",
+  "results": [
+    {
+      "keyword": "Alaska Airlines Flight Disruption & Recovery Tracker",
+      "status": "failed",
+      "error": "Error code: 401 - Authentication Fails, Your api key: ****11de is invalid (request_id: 877aa333-f853-4285-88d2-8315d83b91b1)"
+    },
+    {
+      "keyword": "Britney Spears Comeback & Nostalgia Media Network",
+      "status": "failed",
+      "error": "Error code: 401 - Authentication Fails, Your api key: ****11de is invalid (request_id: 867f98af-d396-485f-a324-393cdd64b587)"
+    },
+    {
+      "keyword": "Lottery Jackpot Strategy & Payout Calculator Suite",
+      "status": "failed",
+      "error": "Error code: 401 - Authentication Fails, Your api key: ****11de is invalid (request_id: 413bce1c-96ac-4102-94d7-54f3c6502f8c)"
+    }
+  ]
+}
