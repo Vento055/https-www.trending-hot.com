@@ -1,0 +1,501 @@
+{
+  "category": "ai",
+  "fetch_date": "2026-12-05T17:47:14.766703+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "ai coding agents",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        9,
+        14,
+        11,
+        10,
+        8,
+        9,
+        11,
+        8,
+        7,
+        8,
+        9,
+        10,
+        10,
+        15,
+        15,
+        9,
+        9,
+        9,
+        8,
+        9,
+        7,
+        10,
+        9,
+        12,
+        12,
+        9,
+        8,
+        10,
+        9,
+        6
+      ],
+      "avg_interest": 16.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "best ai coding agents",
+            "value": 100
+          },
+          {
+            "query": "best coding ai",
+            "value": 100
+          },
+          {
+            "query": "best coding agents",
+            "value": 99
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:51.772170+00:00"
+    },
+    {
+      "keyword": "ai video generation",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        11,
+        11,
+        11,
+        10,
+        10,
+        11,
+        10,
+        10,
+        10,
+        9,
+        10,
+        9,
+        9,
+        10,
+        11,
+        9,
+        9,
+        10,
+        9,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        8,
+        7
+      ],
+      "avg_interest": 17.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "which ai is best for video generation",
+            "value": 400
+          },
+          {
+            "query": "free video generation ai tools",
+            "value": 80
+          },
+          {
+            "query": "best ai for video generation",
+            "value": 60
+          },
+          {
+            "query": "ai for video generation",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "ai for video generation",
+            "value": 100
+          },
+          {
+            "query": "free video generation ai",
+            "value": 59
+          },
+          {
+            "query": "best ai for video generation",
+            "value": 39
+          },
+          {
+            "query": "ai video generation tools",
+            "value": 31
+          },
+          {
+            "query": "sora ai video generation",
+            "value": 11
+          },
+          {
+            "query": "open ai video generation",
+            "value": 10
+          },
+          {
+            "query": "free video generation ai tools",
+            "value": 8
+          },
+          {
+            "query": "google flow",
+            "value": 8
+          },
+          {
+            "query": "google flow ai",
+            "value": 8
+          },
+          {
+            "query": "claude video generation",
+            "value": 8
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:57.972683+00:00"
+    },
+    {
+      "keyword": "ai voice cloning",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        8,
+        9,
+        9,
+        0,
+        10,
+        11,
+        7,
+        12,
+        8,
+        9,
+        9,
+        10,
+        9,
+        8,
+        9,
+        8,
+        8,
+        9,
+        8,
+        7,
+        9,
+        8,
+        7,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7
+      ],
+      "avg_interest": 16.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "kikivoice ai voice cloning",
+            "value": 400
+          },
+          {
+            "query": "ai voice cloning tool",
+            "value": 60
+          },
+          {
+            "query": "ai voice cloning free",
+            "value": 50
+          },
+          {
+            "query": "voice cloning free",
+            "value": 50
+          },
+          {
+            "query": "how to use ai voice cloning",
+            "value": 50
+          },
+          {
+            "query": "voice clone ai free",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "ai voice cloning free",
+            "value": 100
+          },
+          {
+            "query": "voice cloning free",
+            "value": 100
+          },
+          {
+            "query": "best ai voice cloning",
+            "value": 72
+          },
+          {
+            "query": "ai voice clone",
+            "value": 20
+          },
+          {
+            "query": "clone voice",
+            "value": 20
+          },
+          {
+            "query": "voice clone ai",
+            "value": 19
+          },
+          {
+            "query": "ai voice cloning scam",
+            "value": 18
+          },
+          {
+            "query": "ai voice cloning tool",
+            "value": 18
+          },
+          {
+            "query": "ai voice generator",
+            "value": 17
+          },
+          {
+            "query": "ai voice cloning scams",
+            "value": 11
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:47:03.098305+00:00"
+    },
+    {
+      "keyword": "eu ai act",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        7,
+        7,
+        5,
+        10,
+        9,
+        9,
+        9,
+        8,
+        7,
+        8,
+        11,
+        10,
+        7,
+        9,
+        9,
+        4,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        3,
+        4,
+        8,
+        8,
+        9,
+        8,
+        6,
+        4
+      ],
+      "avg_interest": 15.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "eu ai act 2026",
+            "value": 100
+          },
+          {
+            "query": "the eu ai act",
+            "value": 72
+          },
+          {
+            "query": "eu ai act pdf",
+            "value": 18
+          },
+          {
+            "query": "eu ai act news",
+            "value": 12
+          },
+          {
+            "query": "eu ai act timeline",
+            "value": 12
+          },
+          {
+            "query": "eu ai act text",
+            "value": 11
+          },
+          {
+            "query": "eu ai act summary",
+            "value": 5
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:47:09.073203+00:00"
+    },
+    {
+      "keyword": "local llm",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        24,
+        26,
+        27,
+        24,
+        23,
+        23,
+        22,
+        23,
+        19,
+        21,
+        21,
+        20,
+        20,
+        20,
+        24,
+        20,
+        21,
+        19,
+        20,
+        20,
+        19,
+        19,
+        18,
+        18,
+        20,
+        20,
+        19,
+        21,
+        22,
+        17
+      ],
+      "avg_interest": 27.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "top tourist attractions in paris",
+            "value": 42750
+          },
+          {
+            "query": "jev",
+            "value": 42100
+          },
+          {
+            "query": "how to make sushi",
+            "value": 31650
+          },
+          {
+            "query": "best pizza near me",
+            "value": 3200
+          },
+          {
+            "query": "best time to visit maldives",
+            "value": 2700
+          },
+          {
+            "query": "strata local llm",
+            "value": 1850
+          },
+          {
+            "query": "strata",
+            "value": 1800
+          },
+          {
+            "query": "best laptop for work",
+            "value": 1400
+          },
+          {
+            "query": "qwen 3.8 flash next",
+            "value": 1350
+          },
+          {
+            "query": "qwen3.8-27b",
+            "value": 850
+          }
+        ],
+        "top": [
+          {
+            "query": "best local llm",
+            "value": 100
+          },
+          {
+            "query": "local ai",
+            "value": 81
+          },
+          {
+            "query": "local llm model",
+            "value": 57
+          },
+          {
+            "query": "run local llm",
+            "value": 41
+          },
+          {
+            "query": "ollama",
+            "value": 35
+          },
+          {
+            "query": "local llm models",
+            "value": 34
+          },
+          {
+            "query": "what is local llm",
+            "value": 32
+          },
+          {
+            "query": "llm studio",
+            "value": 30
+          },
+          {
+            "query": "qwen",
+            "value": 27
+          },
+          {
+            "query": "local llm for coding",
+            "value": 18
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:47:14.766387+00:00"
+    }
+  ]
+}

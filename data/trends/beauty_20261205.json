@@ -1,0 +1,452 @@
+{
+  "category": "beauty",
+  "fetch_date": "2026-12-05T17:46:10.406352+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "glass skin",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        17,
+        20,
+        19,
+        17,
+        16,
+        17,
+        17,
+        16,
+        20,
+        19,
+        16,
+        18,
+        17,
+        18,
+        18,
+        18,
+        19,
+        16,
+        16,
+        15,
+        16,
+        19,
+        19,
+        19,
+        17,
+        16,
+        16,
+        16,
+        15,
+        14
+      ],
+      "avg_interest": 23.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:45:46.470822+00:00"
+    },
+    {
+      "keyword": "nano hydroxyapatite toothpaste",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        32,
+        34,
+        31,
+        33,
+        42,
+        35,
+        33,
+        30,
+        34,
+        37,
+        33,
+        51,
+        43,
+        34,
+        35,
+        31,
+        36,
+        34,
+        36,
+        36,
+        28,
+        35,
+        39,
+        36,
+        37,
+        37,
+        34,
+        38,
+        38,
+        31
+      ],
+      "avg_interest": 39.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "holydeer nano hydroxyapatite toothpaste",
+            "value": 150
+          },
+          {
+            "query": "fluoride free toothpaste",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "fluoride toothpaste",
+            "value": 100
+          },
+          {
+            "query": "toothpaste with hydroxyapatite",
+            "value": 91
+          },
+          {
+            "query": "fluoride free toothpaste",
+            "value": 56
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 45
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 27
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 27
+          },
+          {
+            "query": "davids toothpaste",
+            "value": 18
+          },
+          {
+            "query": "davids nano hydroxyapatite toothpaste",
+            "value": 18
+          },
+          {
+            "query": "holydeer nano hydroxyapatite toothpaste",
+            "value": 12
+          },
+          {
+            "query": "nano hydroxyapatite toothpaste reddit",
+            "value": 10
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:45:51.673019+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        39,
+        38,
+        0,
+        0,
+        33,
+        34,
+        38,
+        35,
+        52,
+        0,
+        0,
+        36,
+        0,
+        0,
+        46,
+        30,
+        30,
+        33,
+        27,
+        29,
+        21,
+        23,
+        31,
+        30,
+        34,
+        34,
+        33,
+        37,
+        40,
+        31
+      ],
+      "avg_interest": 28.5,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "beet gummies benefits",
+            "value": 70
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 18
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 12
+          },
+          {
+            "query": "goli beet gummies",
+            "value": 8
+          },
+          {
+            "query": "beet gummies for blood pressure",
+            "value": 5
+          },
+          {
+            "query": "super beet gummies",
+            "value": 5
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:45:57.302305+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        18,
+        20,
+        24,
+        15,
+        31,
+        19,
+        28,
+        25,
+        32,
+        32,
+        17,
+        18,
+        26,
+        22,
+        20,
+        18,
+        21,
+        20,
+        21,
+        17,
+        16,
+        18,
+        20,
+        22,
+        21,
+        20,
+        22,
+        20,
+        20,
+        18
+      ],
+      "avg_interest": 26.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "best toe spacers",
+            "value": 100
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 94
+          },
+          {
+            "query": "bunion",
+            "value": 94
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 91
+          },
+          {
+            "query": "gel toe spacers",
+            "value": 88
+          },
+          {
+            "query": "toe spacers amazon",
+            "value": 76
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 69
+          },
+          {
+            "query": "correct toe spacers",
+            "value": 63
+          },
+          {
+            "query": "toe spacers benefits",
+            "value": 52
+          },
+          {
+            "query": "toe spacers for shoes",
+            "value": 46
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:03.835837+00:00"
+    },
+    {
+      "keyword": "scalp serum",
+      "category": "beauty",
+      "google_category_id": 44,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        38,
+        32,
+        34,
+        29,
+        28,
+        32,
+        30,
+        31,
+        40,
+        36,
+        34,
+        30,
+        34,
+        37,
+        35,
+        32,
+        34,
+        31,
+        30,
+        29,
+        30,
+        32,
+        35,
+        38,
+        32,
+        30,
+        28,
+        29,
+        29,
+        25
+      ],
+      "avg_interest": 37.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "loreal oil erasing scalp serum",
+            "value": 400
+          },
+          {
+            "query": "vegan boost scalp serum",
+            "value": 160
+          },
+          {
+            "query": "seen restore scalp serum",
+            "value": 80
+          },
+          {
+            "query": "rhute density and repair scalp serum",
+            "value": 80
+          },
+          {
+            "query": "loreal scalp serum",
+            "value": 70
+          },
+          {
+            "query": "pdrn scalp serum",
+            "value": 50
+          },
+          {
+            "query": "genesis scalp serum",
+            "value": 40
+          },
+          {
+            "query": "kerastase scalp serum",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "hair scalp serum",
+            "value": 100
+          },
+          {
+            "query": "scalp hair growth serum",
+            "value": 23
+          },
+          {
+            "query": "best scalp serum",
+            "value": 19
+          },
+          {
+            "query": "dry scalp serum",
+            "value": 17
+          },
+          {
+            "query": "scalp serum for hair growth",
+            "value": 15
+          },
+          {
+            "query": "ordinary scalp serum",
+            "value": 13
+          },
+          {
+            "query": "kerastase scalp serum",
+            "value": 12
+          },
+          {
+            "query": "scalp serum for dry scalp",
+            "value": 11
+          },
+          {
+            "query": "the ordinary scalp serum",
+            "value": 10
+          },
+          {
+            "query": "loreal scalp serum",
+            "value": 9
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:10.406032+00:00"
+    }
+  ]
+}

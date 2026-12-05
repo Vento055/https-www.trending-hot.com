@@ -1,0 +1,348 @@
+{
+  "category": "tech",
+  "fetch_date": "2026-12-05T17:46:42.308490+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "ai coding agents",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        9,
+        14,
+        11,
+        10,
+        8,
+        9,
+        11,
+        8,
+        7,
+        8,
+        9,
+        10,
+        10,
+        15,
+        15,
+        9,
+        9,
+        9,
+        8,
+        9,
+        7,
+        10,
+        9,
+        12,
+        12,
+        9,
+        8,
+        10,
+        9,
+        6
+      ],
+      "avg_interest": 16.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "best ai coding agents",
+            "value": 100
+          },
+          {
+            "query": "best coding ai",
+            "value": 100
+          },
+          {
+            "query": "best coding agents",
+            "value": 99
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:22.798783+00:00"
+    },
+    {
+      "keyword": "webgpu",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        19,
+        19,
+        15,
+        16,
+        16,
+        17,
+        15,
+        18,
+        13,
+        19,
+        13,
+        15,
+        19,
+        14,
+        17,
+        15,
+        15,
+        16,
+        15,
+        14,
+        15,
+        13,
+        16,
+        14,
+        13,
+        12,
+        13,
+        13,
+        13,
+        10
+      ],
+      "avg_interest": 22.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "azeroth survivors",
+            "value": 142650
+          },
+          {
+            "query": "nfsu2",
+            "value": 66600
+          },
+          {
+            "query": "need for speed underground 2",
+            "value": 57700
+          },
+          {
+            "query": "webgpu is switched on in this browser but it found no usable graphics adapter. check that hardware acceleration is on in the browser settings and the graphics driver is up to date. remote desktop and virtual machines often have no gpu for the browser.",
+            "value": 45350
+          },
+          {
+            "query": "grandv web launcher — basic setup secure yes cross-origin yes webgpu api yes sharedarraybuffer yes gamepad api yes sandbox api checks do not verify driver/gpu or game compatibility.",
+            "value": 32400
+          },
+          {
+            "query": "your browser does not support webgpu",
+            "value": 16950
+          },
+          {
+            "query": "webgpu firefox",
+            "value": 80
+          },
+          {
+            "query": "firefox",
+            "value": 70
+          },
+          {
+            "query": "webgl vs webgpu",
+            "value": 50
+          },
+          {
+            "query": "webgpu chrome",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "webgpu chrome",
+            "value": 100
+          },
+          {
+            "query": "chrome",
+            "value": 98
+          },
+          {
+            "query": "webgl",
+            "value": 98
+          },
+          {
+            "query": "webgpu support",
+            "value": 86
+          },
+          {
+            "query": "webgpu firefox",
+            "value": 67
+          },
+          {
+            "query": "firefox",
+            "value": 65
+          },
+          {
+            "query": "what is webgpu",
+            "value": 55
+          },
+          {
+            "query": "webgpu github",
+            "value": 55
+          },
+          {
+            "query": "webgpu games",
+            "value": 35
+          },
+          {
+            "query": "webgpu test",
+            "value": 32
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:28.344362+00:00"
+    },
+    {
+      "keyword": "rust programming 2026",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        3,
+        1,
+        2,
+        3,
+        2,
+        2,
+        0,
+        2,
+        3,
+        3,
+        2,
+        2,
+        0
+      ],
+      "avg_interest": 3.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:33.218102+00:00"
+    },
+    {
+      "keyword": "htmx",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        18,
+        13,
+        15,
+        13,
+        24,
+        19,
+        14,
+        15,
+        0,
+        0,
+        14,
+        16,
+        23,
+        19,
+        21,
+        13,
+        10,
+        16,
+        15,
+        16,
+        14,
+        15,
+        12,
+        22,
+        16,
+        17,
+        16,
+        15,
+        14,
+        8
+      ],
+      "avg_interest": 22.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:37.594849+00:00"
+    },
+    {
+      "keyword": "notion plugins",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        61,
+        71,
+        99,
+        75,
+        63,
+        100,
+        96,
+        54,
+        81,
+        81,
+        0,
+        72,
+        74,
+        72,
+        80
+      ],
+      "avg_interest": 11.7,
+      "peak_interest": 100,
+      "trend_direction": "rising",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-05T17:46:42.308135+00:00"
+    }
+  ]
+}
