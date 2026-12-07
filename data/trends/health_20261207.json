@@ -1,0 +1,213 @@
+{
+  "category": "health",
+  "fetch_date": "2026-12-07T22:32:56.648224+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        35,
+        42,
+        43,
+        36,
+        34,
+        32,
+        35,
+        41,
+        35,
+        39,
+        47,
+        39,
+        32,
+        39,
+        37,
+        35,
+        38,
+        38,
+        31,
+        37,
+        39,
+        36,
+        38,
+        36,
+        36,
+        37,
+        39,
+        40,
+        36,
+        32
+      ],
+      "avg_interest": 40.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "aarav toothpaste",
+            "value": 16850
+          },
+          {
+            "query": "holydeer nano hydroxyapatite toothpaste",
+            "value": 90
+          }
+        ],
+        "top": [
+          {
+            "query": "nano hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "fluoride toothpaste",
+            "value": 20
+          },
+          {
+            "query": "toothpaste with hydroxyapatite",
+            "value": 19
+          },
+          {
+            "query": "boka toothpaste",
+            "value": 17
+          },
+          {
+            "query": "boka nano hydroxyapatite toothpaste",
+            "value": 17
+          },
+          {
+            "query": "fluoride free toothpaste",
+            "value": 11
+          },
+          {
+            "query": "best hydroxyapatite toothpaste",
+            "value": 10
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 10
+          },
+          {
+            "query": "best toothpaste",
+            "value": 10
+          },
+          {
+            "query": "what is nano hydroxyapatite",
+            "value": 9
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-07T22:32:37.068424+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-07T22:32:42.099216+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        29,
+        19,
+        26,
+        21,
+        34,
+        30,
+        33,
+        35,
+        21,
+        24,
+        28,
+        25,
+        21,
+        25,
+        20,
+        25,
+        26,
+        21,
+        19,
+        23,
+        25,
+        27,
+        26,
+        25,
+        28,
+        24,
+        26,
+        29,
+        27,
+        21
+      ],
+      "avg_interest": 31.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-07T22:32:46.914335+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-07T22:32:51.957254+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-07T22:32:56.647838+00:00"
+    }
+  ]
+}
