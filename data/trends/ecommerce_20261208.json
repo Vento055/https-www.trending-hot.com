@@ -1,0 +1,475 @@
+{
+  "category": "ecommerce",
+  "fetch_date": "2026-12-08T21:11:47.699241+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "shopify ecosystem",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "avg_interest": 2.0,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-08T21:11:27.342293+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        6,
+        4,
+        4,
+        5,
+        5,
+        3,
+        3,
+        5,
+        5,
+        4,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        2,
+        2,
+        4,
+        3
+      ],
+      "avg_interest": 9.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "wellness gadgets",
+            "value": 600
+          },
+          {
+            "query": "ai personal assistant",
+            "value": 500
+          },
+          {
+            "query": "what is social commerce",
+            "value": 110
+          },
+          {
+            "query": "social commerce examples",
+            "value": 40
+          },
+          {
+            "query": "ai agents",
+            "value": 40
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "what is social commerce",
+            "value": 100
+          },
+          {
+            "query": "social media commerce",
+            "value": 96
+          },
+          {
+            "query": "social commerce trends",
+            "value": 59
+          },
+          {
+            "query": "social commerce instagram",
+            "value": 38
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 25
+          },
+          {
+            "query": "social commerce platform",
+            "value": 22
+          },
+          {
+            "query": "social commerce definition",
+            "value": 21
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 21
+          },
+          {
+            "query": "social commerce examples",
+            "value": 12
+          },
+          {
+            "query": "ai agents",
+            "value": 11
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-08T21:11:33.056000+00:00"
+    },
+    {
+      "keyword": "cross border ecommerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "avg_interest": 4.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-08T21:11:37.698520+00:00"
+    },
+    {
+      "keyword": "bnpl",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        25,
+        24,
+        22,
+        22,
+        22,
+        23,
+        19,
+        23,
+        22,
+        26,
+        27,
+        26,
+        19,
+        16,
+        23,
+        21,
+        24,
+        21,
+        21,
+        21,
+        17,
+        23,
+        25,
+        22,
+        21,
+        22,
+        20,
+        15,
+        24,
+        20
+      ],
+      "avg_interest": 25.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "lgbi aptmo bnpl hub",
+            "value": 10150
+          },
+          {
+            "query": "bnpl ahmedabad post office",
+            "value": 190
+          },
+          {
+            "query": "bnpl full form in post office",
+            "value": 170
+          },
+          {
+            "query": "bnpl yogayog bhavan bo bpc",
+            "value": 150
+          },
+          {
+            "query": "bengaluru gpo bnpl centre",
+            "value": 150
+          },
+          {
+            "query": "bnpl adalah",
+            "value": 140
+          },
+          {
+            "query": "nagpur bnpl counter",
+            "value": 110
+          },
+          {
+            "query": "gpo bnpl centre",
+            "value": 110
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub anna road",
+            "value": 80
+          }
+        ],
+        "top": [
+          {
+            "query": "what is bnpl",
+            "value": 100
+          },
+          {
+            "query": "bnpl meaning",
+            "value": 54
+          },
+          {
+            "query": "bnpl payment",
+            "value": 50
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 35
+          },
+          {
+            "query": "buy now pay later",
+            "value": 31
+          },
+          {
+            "query": "bnpl malaysia",
+            "value": 29
+          },
+          {
+            "query": "bnpl account",
+            "value": 28
+          },
+          {
+            "query": "bnpl uk",
+            "value": 28
+          },
+          {
+            "query": "bnpl apps",
+            "value": 28
+          },
+          {
+            "query": "bnpl loan",
+            "value": 28
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-08T21:11:42.730823+00:00"
+    },
+    {
+      "keyword": "headless commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        5,
+        5,
+        0,
+        4,
+        3,
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "avg_interest": 8.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "what is headless commerce",
+            "value": 80
+          },
+          {
+            "query": "composable commerce",
+            "value": 80
+          },
+          {
+            "query": "nordvpn free",
+            "value": 70
+          },
+          {
+            "query": "nordpass app",
+            "value": 70
+          },
+          {
+            "query": "nordpass coupon",
+            "value": 60
+          },
+          {
+            "query": "surfshark login",
+            "value": 60
+          },
+          {
+            "query": "surfshark review",
+            "value": 60
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "what is headless commerce",
+            "value": 100
+          },
+          {
+            "query": "headless commerce platform",
+            "value": 76
+          },
+          {
+            "query": "composable commerce",
+            "value": 56
+          },
+          {
+            "query": "hostinger",
+            "value": 49
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 47
+          },
+          {
+            "query": "nordvpn promo",
+            "value": 32
+          },
+          {
+            "query": "surfshark review",
+            "value": 31
+          },
+          {
+            "query": "surfshark login",
+            "value": 29
+          },
+          {
+            "query": "shopify coupon",
+            "value": 29
+          },
+          {
+            "query": "surfshark coupon",
+            "value": 28
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-08T21:11:47.698876+00:00"
+    }
+  ]
+}
