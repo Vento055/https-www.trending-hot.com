@@ -1,0 +1,426 @@
+{
+  "category": "ai",
+  "fetch_date": "2026-12-09T23:55:57.340616+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "ai coding agents",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        8,
+        9,
+        10,
+        9,
+        7,
+        11,
+        10,
+        10,
+        11,
+        12,
+        15,
+        10,
+        8,
+        9,
+        10,
+        9,
+        7,
+        10,
+        9,
+        12,
+        12,
+        9,
+        8,
+        9,
+        9,
+        7,
+        7,
+        8,
+        10,
+        8
+      ],
+      "avg_interest": 15.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "best ai coding agents",
+            "value": 100
+          },
+          {
+            "query": "vibe coding",
+            "value": 19
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:55:33.853950+00:00"
+    },
+    {
+      "keyword": "ai video generation",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        8,
+        11,
+        9,
+        8,
+        10,
+        11,
+        11,
+        10,
+        10,
+        9,
+        8,
+        8,
+        8,
+        9,
+        9,
+        8,
+        9,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7
+      ],
+      "avg_interest": 16.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "which ai is best for video generation",
+            "value": 350
+          },
+          {
+            "query": "best free ai for video generation",
+            "value": 100
+          },
+          {
+            "query": "free ai video generation tools",
+            "value": 80
+          },
+          {
+            "query": "best ai for video generation",
+            "value": 80
+          },
+          {
+            "query": "ai video generation free",
+            "value": 50
+          },
+          {
+            "query": "ai for video generation",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "ai for video generation",
+            "value": 100
+          },
+          {
+            "query": "ai video generation free",
+            "value": 62
+          },
+          {
+            "query": "best ai for video generation",
+            "value": 41
+          },
+          {
+            "query": "ai video generation tools",
+            "value": 31
+          },
+          {
+            "query": "sora ai",
+            "value": 10
+          },
+          {
+            "query": "sora",
+            "value": 10
+          },
+          {
+            "query": "sora video generation",
+            "value": 10
+          },
+          {
+            "query": "sora ai video generation",
+            "value": 10
+          },
+          {
+            "query": "open ai video generation",
+            "value": 10
+          },
+          {
+            "query": "best free ai for video generation",
+            "value": 9
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:55:40.128073+00:00"
+    },
+    {
+      "keyword": "ai voice cloning",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        10,
+        12,
+        7,
+        11,
+        8,
+        9,
+        9,
+        8,
+        9,
+        7,
+        10,
+        13,
+        8,
+        8,
+        9,
+        7,
+        8,
+        7,
+        7,
+        8,
+        8,
+        7,
+        8,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        7
+      ],
+      "avg_interest": 15.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "how to bake a cake",
+            "value": 38100
+          },
+          {
+            "query": "kikivoice",
+            "value": 350
+          },
+          {
+            "query": "kikivoice ai voice cloning",
+            "value": 350
+          },
+          {
+            "query": "walmart near me",
+            "value": 300
+          },
+          {
+            "query": "ai voice cloner",
+            "value": 250
+          },
+          {
+            "query": "kiki voice ai",
+            "value": 200
+          },
+          {
+            "query": "mp4 to mp3",
+            "value": 160
+          },
+          {
+            "query": "ai voice cloning online free",
+            "value": 80
+          },
+          {
+            "query": "free voice cloning",
+            "value": 50
+          },
+          {
+            "query": "free voice cloning ai",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "free voice cloning",
+            "value": 100
+          },
+          {
+            "query": "free voice cloning ai",
+            "value": 100
+          },
+          {
+            "query": "best ai voice cloning",
+            "value": 73
+          },
+          {
+            "query": "ai voice clone",
+            "value": 20
+          },
+          {
+            "query": "voice clone",
+            "value": 19
+          },
+          {
+            "query": "text to speech",
+            "value": 17
+          },
+          {
+            "query": "ai voice cloning scam",
+            "value": 17
+          },
+          {
+            "query": "ai voice cloning tools",
+            "value": 11
+          },
+          {
+            "query": "voice studio",
+            "value": 11
+          },
+          {
+            "query": "ai voice cloning online free",
+            "value": 11
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:55:45.514132+00:00"
+    },
+    {
+      "keyword": "eu ai act",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        9,
+        8,
+        9,
+        8,
+        7,
+        7,
+        11,
+        10,
+        8,
+        9,
+        9,
+        7,
+        8,
+        9,
+        8,
+        7,
+        6,
+        6,
+        3,
+        4,
+        8,
+        8,
+        9,
+        8,
+        7,
+        4,
+        4,
+        7,
+        7,
+        6
+      ],
+      "avg_interest": 14.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "best pizza near me",
+            "value": 750
+          },
+          {
+            "query": "gdpr",
+            "value": 170
+          }
+        ],
+        "top": [
+          {
+            "query": "eu ai act 2026",
+            "value": 100
+          },
+          {
+            "query": "the eu ai act",
+            "value": 80
+          },
+          {
+            "query": "gdpr",
+            "value": 41
+          },
+          {
+            "query": "eu ai act pdf",
+            "value": 19
+          },
+          {
+            "query": "eu ai act news",
+            "value": 14
+          },
+          {
+            "query": "eu ai act text",
+            "value": 13
+          },
+          {
+            "query": "eu ai act timeline",
+            "value": 12
+          },
+          {
+            "query": "eu ai act summary",
+            "value": 5
+          },
+          {
+            "query": "best pizza near me",
+            "value": 1
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:55:51.751077+00:00"
+    },
+    {
+      "keyword": "local llm",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:55:57.340231+00:00"
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "category": "health",
+  "fetch_date": "2026-12-09T23:57:37.082703+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        36,
+        28,
+        29,
+        29,
+        28,
+        34,
+        27,
+        32,
+        39,
+        36,
+        26,
+        31,
+        30,
+        29,
+        36,
+        31,
+        25,
+        30,
+        32,
+        29,
+        31,
+        31,
+        30,
+        30,
+        32,
+        32,
+        29,
+        31,
+        31,
+        24
+      ],
+      "avg_interest": 33.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "toothpaste",
+            "value": 100
+          },
+          {
+            "query": "nano hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "fluoride toothpaste",
+            "value": 18
+          },
+          {
+            "query": "toothpaste with hydroxyapatite",
+            "value": 16
+          },
+          {
+            "query": "boka toothpaste",
+            "value": 16
+          },
+          {
+            "query": "boka nano hydroxyapatite toothpaste",
+            "value": 16
+          },
+          {
+            "query": "fluoride free toothpaste",
+            "value": 10
+          },
+          {
+            "query": "best toothpaste",
+            "value": 10
+          },
+          {
+            "query": "best hydroxyapatite toothpaste",
+            "value": 10
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:57:17.232798+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:57:21.934658+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        33,
+        20,
+        33,
+        35,
+        27,
+        25,
+        28,
+        39,
+        32,
+        29,
+        28,
+        26,
+        25,
+        21,
+        36,
+        22,
+        21,
+        24,
+        26,
+        29,
+        28,
+        27,
+        29,
+        26,
+        28,
+        31,
+        29,
+        27,
+        29,
+        24
+      ],
+      "avg_interest": 33.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "toe socks",
+            "value": 70
+          }
+        ],
+        "top": [
+          {
+            "query": "best toe spacers",
+            "value": 100
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 92
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 88
+          },
+          {
+            "query": "gel toe spacers",
+            "value": 85
+          },
+          {
+            "query": "amazon toe spacers",
+            "value": 81
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 65
+          },
+          {
+            "query": "correct toe spacers",
+            "value": 63
+          },
+          {
+            "query": "toe spacers benefits",
+            "value": 53
+          },
+          {
+            "query": "toe spacers for shoes",
+            "value": 50
+          },
+          {
+            "query": "big toe spacers",
+            "value": 42
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:57:26.874482+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:57:31.534207+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        43,
+        43,
+        46,
+        38,
+        42,
+        44,
+        38,
+        38,
+        38,
+        39,
+        30,
+        34,
+        32,
+        37,
+        38,
+        35,
+        29,
+        36,
+        42,
+        45,
+        45,
+        43,
+        38,
+        40,
+        40,
+        38,
+        38,
+        42,
+        40,
+        33
+      ],
+      "avg_interest": 43.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "are creatine gummies as effective as powder",
+            "value": 100
+          },
+          {
+            "query": "creatine gummies chemist warehouse",
+            "value": 90
+          },
+          {
+            "query": "are creatine gummies effective",
+            "value": 60
+          },
+          {
+            "query": "are creatine gummies as good as powder",
+            "value": 60
+          },
+          {
+            "query": "creatine pills",
+            "value": 50
+          },
+          {
+            "query": "arrae creatine gummies",
+            "value": 40
+          },
+          {
+            "query": "arrae",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "best creatine",
+            "value": 100
+          },
+          {
+            "query": "best creatine gummies",
+            "value": 99
+          },
+          {
+            "query": "creatine monohydrate gummies",
+            "value": 93
+          },
+          {
+            "query": "creatine monohydrate",
+            "value": 93
+          },
+          {
+            "query": "create gummies creatine",
+            "value": 84
+          },
+          {
+            "query": "create",
+            "value": 84
+          },
+          {
+            "query": "create creatine",
+            "value": 84
+          },
+          {
+            "query": "create gummies",
+            "value": 83
+          },
+          {
+            "query": "creatine powder",
+            "value": 75
+          },
+          {
+            "query": "omni creatine gummies",
+            "value": 53
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-09T23:57:37.082328+00:00"
+    }
+  ]
+}
