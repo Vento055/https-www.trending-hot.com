@@ -1,0 +1,443 @@
+{
+  "category": "ecommerce",
+  "fetch_date": "2026-12-12T02:11:37.240462+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "shopify ecosystem",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avg_interest": 3.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-12T02:11:17.096415+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        5,
+        3,
+        3,
+        5,
+        6,
+        4,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        2,
+        2,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3
+      ],
+      "avg_interest": 8.9,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "healthy cooking tools",
+            "value": 650
+          },
+          {
+            "query": "best productivity apps 2025",
+            "value": 600
+          },
+          {
+            "query": "wellness gadgets",
+            "value": 600
+          },
+          {
+            "query": "ai personal assistant",
+            "value": 500
+          },
+          {
+            "query": "ai video generator",
+            "value": 300
+          },
+          {
+            "query": "cooking",
+            "value": 250
+          },
+          {
+            "query": "what is social commerce",
+            "value": 110
+          },
+          {
+            "query": "social commerce examples",
+            "value": 60
+          },
+          {
+            "query": "ai agents",
+            "value": 60
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "what is social commerce",
+            "value": 100
+          },
+          {
+            "query": "social media commerce",
+            "value": 98
+          },
+          {
+            "query": "social commerce trends",
+            "value": 56
+          },
+          {
+            "query": "social commerce instagram",
+            "value": 37
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 26
+          },
+          {
+            "query": "social commerce platform",
+            "value": 22
+          },
+          {
+            "query": "social commerce definition",
+            "value": 21
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 20
+          },
+          {
+            "query": "social commerce examples",
+            "value": 13
+          },
+          {
+            "query": "cooking",
+            "value": 13
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-12T02:11:22.387599+00:00"
+    },
+    {
+      "keyword": "cross border ecommerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        1,
+        2,
+        0
+      ],
+      "avg_interest": 4.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-12T02:11:26.889739+00:00"
+    },
+    {
+      "keyword": "bnpl",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        23,
+        22,
+        18,
+        22,
+        23,
+        24,
+        26,
+        23,
+        19,
+        15,
+        23,
+        17,
+        21,
+        20,
+        22,
+        20,
+        16,
+        22,
+        23,
+        22,
+        24,
+        20,
+        19,
+        15,
+        20,
+        22,
+        21,
+        22,
+        17,
+        14
+      ],
+      "avg_interest": 24.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "bnpl ahmedabad post office",
+            "value": 13000
+          },
+          {
+            "query": "bnpl 是 什麼",
+            "value": 500
+          },
+          {
+            "query": "bnpl adalah",
+            "value": 160
+          },
+          {
+            "query": "bnpl ahmedabad",
+            "value": 150
+          },
+          {
+            "query": "cpc itd bnpl booking hub location",
+            "value": 130
+          },
+          {
+            "query": "gpo bnpl centre",
+            "value": 120
+          },
+          {
+            "query": "bnpl это",
+            "value": 120
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 110
+          },
+          {
+            "query": "bnpl means",
+            "value": 80
+          },
+          {
+            "query": "bnpl hub anna road",
+            "value": 70
+          }
+        ],
+        "top": [
+          {
+            "query": "what is bnpl",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub",
+            "value": 62
+          },
+          {
+            "query": "bnpl meaning",
+            "value": 55
+          },
+          {
+            "query": "bnpl payment",
+            "value": 47
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 35
+          },
+          {
+            "query": "bnpl malaysia",
+            "value": 29
+          },
+          {
+            "query": "bnpl apps",
+            "value": 28
+          },
+          {
+            "query": "bnpl account",
+            "value": 28
+          },
+          {
+            "query": "bnpl uk",
+            "value": 26
+          },
+          {
+            "query": "bnpl loan",
+            "value": 26
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-12T02:11:31.949716+00:00"
+    },
+    {
+      "keyword": "headless commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        4,
+        5,
+        4,
+        0,
+        0,
+        5,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "avg_interest": 7.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "what is headless commerce",
+            "value": 100
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 80
+          }
+        ],
+        "top": [
+          {
+            "query": "what is headless commerce",
+            "value": 100
+          },
+          {
+            "query": "headless commerce platform",
+            "value": 66
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 50
+          },
+          {
+            "query": "headless commerce platforms",
+            "value": 29
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-12T02:11:37.240127+00:00"
+    }
+  ]
+}
