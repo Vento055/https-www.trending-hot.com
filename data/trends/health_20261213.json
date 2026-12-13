@@ -1,0 +1,379 @@
+{
+  "category": "health",
+  "fetch_date": "2026-12-13T00:56:08.173972+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        30,
+        40,
+        33,
+        36,
+        46,
+        37,
+        32,
+        38,
+        37,
+        35,
+        41,
+        46,
+        35,
+        44,
+        29,
+        35,
+        37,
+        36,
+        35,
+        37,
+        39,
+        38,
+        35,
+        37,
+        37,
+        32,
+        37,
+        33,
+        28,
+        41
+      ],
+      "avg_interest": 39.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "holydeer nano hydroxyapatite toothpaste",
+            "value": 100
+          }
+        ],
+        "top": [
+          {
+            "query": "nano hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "boka nano hydroxyapatite toothpaste",
+            "value": 16
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 10
+          },
+          {
+            "query": "what is nano hydroxyapatite",
+            "value": 9
+          },
+          {
+            "query": "10 nano hydroxyapatite",
+            "value": 6
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "fluoride vs nano hydroxyapatite",
+            "value": 4
+          },
+          {
+            "query": "does nano hydroxyapatite work",
+            "value": 3
+          },
+          {
+            "query": "davids nano hydroxyapatite toothpaste",
+            "value": 3
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-13T00:55:49.466011+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        70,
+        0,
+        47,
+        53,
+        51,
+        0,
+        45,
+        0,
+        64,
+        54,
+        50,
+        0,
+        0,
+        0,
+        0,
+        42,
+        49,
+        46,
+        45,
+        52,
+        57,
+        58,
+        52,
+        47,
+        48,
+        50,
+        46,
+        42,
+        39,
+        0
+      ],
+      "avg_interest": 41.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "beetroot juice",
+            "value": 110
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 70
+          },
+          {
+            "query": "beetroot gummies benefits",
+            "value": 60
+          },
+          {
+            "query": "beetroot benefits",
+            "value": 60
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 19
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 13
+          },
+          {
+            "query": "beetroot gummies",
+            "value": 13
+          },
+          {
+            "query": "beetroot",
+            "value": 13
+          },
+          {
+            "query": "goli beet gummies",
+            "value": 8
+          },
+          {
+            "query": "beet gummies for blood pressure",
+            "value": 6
+          },
+          {
+            "query": "super beet gummies",
+            "value": 4
+          },
+          {
+            "query": "beet gummies walmart",
+            "value": 3
+          },
+          {
+            "query": "beetroot gummies benefits",
+            "value": 3
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-13T00:55:54.021850+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-13T00:55:58.542807+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-13T00:56:03.236066+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        40,
+        43,
+        38,
+        37,
+        39,
+        39,
+        28,
+        32,
+        33,
+        36,
+        35,
+        36,
+        29,
+        34,
+        36,
+        44,
+        44,
+        42,
+        38,
+        41,
+        38,
+        39,
+        41,
+        40,
+        39,
+        37,
+        36,
+        34,
+        27,
+        44
+      ],
+      "avg_interest": 42.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "oxyshred creatine gummies",
+            "value": 170
+          },
+          {
+            "query": "are creatine gummies as effective as powder",
+            "value": 100
+          },
+          {
+            "query": "bear balanced creatine gummies review",
+            "value": 80
+          },
+          {
+            "query": "esn creatine gummies",
+            "value": 80
+          },
+          {
+            "query": "creatine gummies chemist warehouse",
+            "value": 60
+          },
+          {
+            "query": "are creatine gummies effective",
+            "value": 50
+          },
+          {
+            "query": "arrae creatine gummies reviews",
+            "value": 50
+          },
+          {
+            "query": "arrae",
+            "value": 40
+          },
+          {
+            "query": "arrae creatine gummies",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "best creatine gummies",
+            "value": 100
+          },
+          {
+            "query": "creatine monohydrate gummies",
+            "value": 93
+          },
+          {
+            "query": "create gummies creatine",
+            "value": 84
+          },
+          {
+            "query": "omni creatine gummies",
+            "value": 49
+          },
+          {
+            "query": "creatine gummies for women",
+            "value": 47
+          },
+          {
+            "query": "creatine for women",
+            "value": 47
+          },
+          {
+            "query": "arrae",
+            "value": 47
+          },
+          {
+            "query": "arrae creatine gummies",
+            "value": 46
+          },
+          {
+            "query": "creatine gummies review",
+            "value": 33
+          },
+          {
+            "query": "creatine gummies vs powder",
+            "value": 26
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-13T00:56:08.173592+00:00"
+    }
+  ]
+}
