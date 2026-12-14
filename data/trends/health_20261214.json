@@ -1,0 +1,422 @@
+{
+  "category": "health",
+  "fetch_date": "2026-12-14T00:35:07.777361+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        37,
+        36,
+        38,
+        46,
+        42,
+        30,
+        40,
+        38,
+        35,
+        42,
+        45,
+        32,
+        44,
+        34,
+        31,
+        38,
+        39,
+        37,
+        39,
+        40,
+        40,
+        37,
+        38,
+        39,
+        35,
+        38,
+        34,
+        35,
+        34,
+        42
+      ],
+      "avg_interest": 40.9,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "nano hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "boka nano hydroxyapatite toothpaste",
+            "value": 15
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 10
+          },
+          {
+            "query": "what is nano hydroxyapatite",
+            "value": 9
+          },
+          {
+            "query": "nano hydroxyapatite vs hydroxyapatite",
+            "value": 8
+          },
+          {
+            "query": "10 nano hydroxyapatite",
+            "value": 6
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "nano hydroxyapatite vs fluoride",
+            "value": 4
+          },
+          {
+            "query": "does nano hydroxyapatite work",
+            "value": 3
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-14T00:34:48.598104+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        27,
+        0,
+        0,
+        28,
+        28,
+        41,
+        33,
+        27,
+        0,
+        0,
+        0,
+        27,
+        37,
+        26,
+        25,
+        25,
+        29,
+        31,
+        31,
+        28,
+        26,
+        26,
+        27,
+        25,
+        23,
+        23,
+        18,
+        0
+      ],
+      "avg_interest": 23.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "beet root gummies benefits",
+            "value": 50
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 18
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 13
+          },
+          {
+            "query": "goli beet gummies",
+            "value": 8
+          },
+          {
+            "query": "beet gummies for blood pressure",
+            "value": 5
+          },
+          {
+            "query": "super beet gummies",
+            "value": 4
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-14T00:34:53.047892+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        30,
+        22,
+        32,
+        32,
+        24,
+        22,
+        21,
+        25,
+        28,
+        20,
+        25,
+        22,
+        23,
+        26,
+        23,
+        24,
+        23,
+        25,
+        22,
+        23,
+        26,
+        25,
+        24,
+        25,
+        23,
+        26,
+        25,
+        23,
+        21,
+        28
+      ],
+      "avg_interest": 28.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "toe spacers walgreens",
+            "value": 120
+          }
+        ],
+        "top": [
+          {
+            "query": "best toe spacers",
+            "value": 100
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 92
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 86
+          },
+          {
+            "query": "bunion",
+            "value": 86
+          },
+          {
+            "query": "gel toe spacers",
+            "value": 76
+          },
+          {
+            "query": "amazon toe spacers",
+            "value": 75
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 62
+          },
+          {
+            "query": "correct toe spacers",
+            "value": 61
+          },
+          {
+            "query": "toe separators",
+            "value": 61
+          },
+          {
+            "query": "toe spacers benefits",
+            "value": 52
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-14T00:34:57.534054+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        26,
+        34,
+        34,
+        25,
+        32,
+        29,
+        32,
+        27,
+        35,
+        27,
+        25,
+        23,
+        27,
+        31,
+        29,
+        29,
+        29,
+        29,
+        29,
+        28,
+        31,
+        31,
+        31,
+        33,
+        30,
+        31,
+        29,
+        31,
+        29,
+        45
+      ],
+      "avg_interest": 38.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "magnesium foot spray for sleep",
+            "value": 250
+          },
+          {
+            "query": "does magnesium spray work",
+            "value": 60
+          },
+          {
+            "query": "is magnesium spray good for you",
+            "value": 60
+          },
+          {
+            "query": "cocokind magnesium spray",
+            "value": 50
+          },
+          {
+            "query": "what does magnesium spray do for the body",
+            "value": 50
+          },
+          {
+            "query": "does magnesium spray help you sleep",
+            "value": 50
+          },
+          {
+            "query": "magnesium spray for leg cramps",
+            "value": 50
+          },
+          {
+            "query": "better you magnesium spray",
+            "value": 50
+          },
+          {
+            "query": "what does magnesium spray do",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "magnesium oil spray",
+            "value": 100
+          },
+          {
+            "query": "magnesium spray sleep",
+            "value": 74
+          },
+          {
+            "query": "teals magnesium spray",
+            "value": 53
+          },
+          {
+            "query": "dr teals magnesium spray",
+            "value": 48
+          },
+          {
+            "query": "magnesium spray for sleep",
+            "value": 44
+          },
+          {
+            "query": "magnesium glycinate spray",
+            "value": 40
+          },
+          {
+            "query": "magnesium body spray",
+            "value": 40
+          },
+          {
+            "query": "best magnesium spray",
+            "value": 37
+          },
+          {
+            "query": "magnesium spray benefits",
+            "value": 27
+          },
+          {
+            "query": "spray magnesium on feet",
+            "value": 26
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-14T00:35:02.682573+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-14T00:35:07.776951+00:00"
+    }
+  ]
+}
