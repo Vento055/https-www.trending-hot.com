@@ -1,0 +1,404 @@
+{
+  "category": "ecommerce",
+  "fetch_date": "2026-12-15T06:09:45.405063+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "shopify ecosystem",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "unknown",
+      "data_points": 0,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:09:26.302228+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        5,
+        6,
+        4,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        5,
+        2,
+        2,
+        2,
+        2,
+        4,
+        3,
+        4,
+        4,
+        4,
+        2,
+        2,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4
+      ],
+      "avg_interest": 8.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "commerce social u of m",
+            "value": 16000
+          },
+          {
+            "query": "interstate commerce act",
+            "value": 500
+          },
+          {
+            "query": "what is social commerce",
+            "value": 110
+          },
+          {
+            "query": "social commerce examples",
+            "value": 80
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "what is social commerce",
+            "value": 100
+          },
+          {
+            "query": "social media commerce",
+            "value": 98
+          },
+          {
+            "query": "social commerce trends",
+            "value": 56
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 26
+          },
+          {
+            "query": "social commerce platform",
+            "value": 23
+          },
+          {
+            "query": "social commerce definition",
+            "value": 21
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 21
+          },
+          {
+            "query": "interstate commerce act",
+            "value": 15
+          },
+          {
+            "query": "social commerce examples",
+            "value": 14
+          },
+          {
+            "query": "social commerce solutions",
+            "value": 11
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:09:31.539870+00:00"
+    },
+    {
+      "keyword": "cross border ecommerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0
+      ],
+      "avg_interest": 2.9,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:09:35.950538+00:00"
+    },
+    {
+      "keyword": "bnpl",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        21,
+        22,
+        24,
+        25,
+        24,
+        20,
+        16,
+        22,
+        17,
+        22,
+        20,
+        25,
+        22,
+        19,
+        20,
+        23,
+        22,
+        21,
+        20,
+        19,
+        15,
+        21,
+        22,
+        20,
+        22,
+        20,
+        21,
+        16,
+        17,
+        25
+      ],
+      "avg_interest": 24.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "bnpl 是 什麼",
+            "value": 7550
+          },
+          {
+            "query": "lgbi aptmo bnpl hub",
+            "value": 400
+          },
+          {
+            "query": "bnpl ahmedabad post office",
+            "value": 130
+          },
+          {
+            "query": "gpo bnpl centre",
+            "value": 120
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub anna road",
+            "value": 80
+          },
+          {
+            "query": "very bnpl",
+            "value": 50
+          },
+          {
+            "query": "jpmcb bnpl",
+            "value": 50
+          },
+          {
+            "query": "bnpl hub",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "what is bnpl",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub",
+            "value": 63
+          },
+          {
+            "query": "bnpl meaning",
+            "value": 55
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 37
+          },
+          {
+            "query": "bnpl apps",
+            "value": 29
+          },
+          {
+            "query": "bnpl malaysia",
+            "value": 28
+          },
+          {
+            "query": "bnpl account",
+            "value": 27
+          },
+          {
+            "query": "bnpl loan",
+            "value": 27
+          },
+          {
+            "query": "bnpl uk",
+            "value": 26
+          },
+          {
+            "query": "bnpl companies",
+            "value": 23
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:09:40.741442+00:00"
+    },
+    {
+      "keyword": "headless commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "avg_interest": 7.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "what is headless commerce",
+            "value": 100
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 100
+          },
+          {
+            "query": "headless commerce solutions",
+            "value": 70
+          },
+          {
+            "query": "headless commerce solution",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "what is headless commerce",
+            "value": 100
+          },
+          {
+            "query": "headless commerce platform",
+            "value": 66
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 50
+          },
+          {
+            "query": "headless commerce platforms",
+            "value": 31
+          },
+          {
+            "query": "headless commerce solutions",
+            "value": 18
+          },
+          {
+            "query": "headless commerce solution",
+            "value": 14
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:09:45.404731+00:00"
+    }
+  ]
+}

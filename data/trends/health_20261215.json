@@ -1,0 +1,543 @@
+{
+  "category": "health",
+  "fetch_date": "2026-12-15T06:10:45.437998+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        44,
+        39,
+        54,
+        48,
+        38,
+        43,
+        44,
+        39,
+        52,
+        50,
+        42,
+        53,
+        37,
+        36,
+        41,
+        42,
+        41,
+        43,
+        45,
+        46,
+        41,
+        44,
+        43,
+        38,
+        43,
+        38,
+        39,
+        44,
+        41,
+        52
+      ],
+      "avg_interest": 45.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "holydeer nano hydroxyapatite toothpaste",
+            "value": 100
+          }
+        ],
+        "top": [
+          {
+            "query": "hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "nano hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "toothpaste",
+            "value": 100
+          },
+          {
+            "query": "boka nano hydroxyapatite toothpaste",
+            "value": 16
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 10
+          },
+          {
+            "query": "what is nano hydroxyapatite",
+            "value": 9
+          },
+          {
+            "query": "10 nano hydroxyapatite",
+            "value": 6
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "fluoride vs nano hydroxyapatite",
+            "value": 4
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:10:26.394842+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        52,
+        54,
+        0,
+        61,
+        0,
+        80,
+        55,
+        0,
+        0,
+        0,
+        0,
+        52,
+        79,
+        58,
+        50,
+        49,
+        54,
+        59,
+        63,
+        55,
+        52,
+        51,
+        52,
+        49,
+        46,
+        47,
+        43,
+        40,
+        78
+      ],
+      "avg_interest": 46.7,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "what does beet root do for men",
+            "value": 46300
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 50
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "beet root",
+            "value": 100
+          },
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 17
+          },
+          {
+            "query": "beetroot gummies",
+            "value": 12
+          },
+          {
+            "query": "beetroot",
+            "value": 12
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 12
+          },
+          {
+            "query": "nitric oxide",
+            "value": 12
+          },
+          {
+            "query": "goli beet gummies",
+            "value": 8
+          },
+          {
+            "query": "goli gummies",
+            "value": 8
+          },
+          {
+            "query": "beet juice",
+            "value": 8
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:10:30.955673+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        20,
+        26,
+        37,
+        24,
+        23,
+        24,
+        21,
+        21,
+        23,
+        23,
+        20,
+        22,
+        30,
+        24,
+        32,
+        24,
+        26,
+        24,
+        25,
+        28,
+        26,
+        25,
+        26,
+        23,
+        27,
+        27,
+        24,
+        29,
+        24,
+        33
+      ],
+      "avg_interest": 30.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "toe spacers walgreens",
+            "value": 110
+          }
+        ],
+        "top": [
+          {
+            "query": "bunions",
+            "value": 100
+          },
+          {
+            "query": "best toe spacers",
+            "value": 81
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 73
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 67
+          },
+          {
+            "query": "bunion",
+            "value": 67
+          },
+          {
+            "query": "gel toe spacers",
+            "value": 62
+          },
+          {
+            "query": "amazon toe spacers",
+            "value": 62
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 50
+          },
+          {
+            "query": "correct toe spacers",
+            "value": 49
+          },
+          {
+            "query": "toe separators",
+            "value": 49
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:10:35.469741+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        32,
+        34,
+        26,
+        32,
+        30,
+        34,
+        25,
+        34,
+        29,
+        22,
+        21,
+        25,
+        26,
+        28,
+        29,
+        28,
+        29,
+        29,
+        28,
+        30,
+        30,
+        31,
+        32,
+        29,
+        29,
+        28,
+        30,
+        34,
+        26,
+        41
+      ],
+      "avg_interest": 37.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "magnesium foot spray for sleep",
+            "value": 250
+          },
+          {
+            "query": "cocokind magnesium spray",
+            "value": 100
+          },
+          {
+            "query": "magnesium spray voeten",
+            "value": 60
+          },
+          {
+            "query": "magnesium spray for leg cramps",
+            "value": 60
+          },
+          {
+            "query": "does magnesium spray work",
+            "value": 50
+          },
+          {
+            "query": "what does magnesium spray do",
+            "value": 50
+          },
+          {
+            "query": "what does magnesium spray do for the body",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "magnesium oil spray",
+            "value": 100
+          },
+          {
+            "query": "magnesium oil",
+            "value": 100
+          },
+          {
+            "query": "sleep spray",
+            "value": 74
+          },
+          {
+            "query": "magnesium sleep spray",
+            "value": 74
+          },
+          {
+            "query": "magnesium sleep",
+            "value": 73
+          },
+          {
+            "query": "teals magnesium spray",
+            "value": 52
+          },
+          {
+            "query": "dr teals magnesium spray",
+            "value": 49
+          },
+          {
+            "query": "magnesium for sleep",
+            "value": 44
+          },
+          {
+            "query": "magnesium spray for sleep",
+            "value": 44
+          },
+          {
+            "query": "magnesium glycinate",
+            "value": 41
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:10:40.539166+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        37,
+        36,
+        37,
+        36,
+        28,
+        30,
+        31,
+        34,
+        34,
+        33,
+        28,
+        31,
+        33,
+        39,
+        40,
+        41,
+        36,
+        40,
+        36,
+        35,
+        35,
+        39,
+        42,
+        35,
+        35,
+        34,
+        36,
+        35,
+        33,
+        47
+      ],
+      "avg_interest": 40.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "oxyshred creatine gummies",
+            "value": 170
+          },
+          {
+            "query": "are creatine gummies as effective as powder",
+            "value": 100
+          },
+          {
+            "query": "creatine gummies chemist warehouse",
+            "value": 90
+          },
+          {
+            "query": "creatine gummies nz",
+            "value": 80
+          },
+          {
+            "query": "are creatine gummies as good as powder",
+            "value": 60
+          },
+          {
+            "query": "are creatine gummies effective",
+            "value": 60
+          },
+          {
+            "query": "arrae creatine gummies reviews",
+            "value": 50
+          },
+          {
+            "query": "arrae creatine gummies",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "best creatine gummies",
+            "value": 100
+          },
+          {
+            "query": "creatine monohydrate gummies",
+            "value": 94
+          },
+          {
+            "query": "creatine monohydrate",
+            "value": 93
+          },
+          {
+            "query": "create creatine gummies",
+            "value": 84
+          },
+          {
+            "query": "omni creatine gummies",
+            "value": 49
+          },
+          {
+            "query": "omni",
+            "value": 49
+          },
+          {
+            "query": "arrae creatine gummies",
+            "value": 48
+          },
+          {
+            "query": "creatine for women",
+            "value": 47
+          },
+          {
+            "query": "creatine gummies for women",
+            "value": 47
+          },
+          {
+            "query": "creatine gummies review",
+            "value": 33
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-15T06:10:45.437581+00:00"
+    }
+  ]
+}
