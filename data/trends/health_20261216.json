@@ -1,277 +1,108 @@
 {
   "category": "health",
-  "fetch_date": "2026-12-16T04:10:10.003875+00:00",
+  "fetch_date": "2026-12-16T19:20:24.104504+00:00",
   "total_keywords": 5,
-  "source": "google_trends",
+  "source": "signals_fallback",
   "data": [
     {
-      "keyword": "nano hydroxyapatite",
+      "keyword": "Alaska Airlines Flight Disruption & Recovery Tracker",
       "category": "health",
       "google_category_id": 45,
       "geo": "global",
       "timeframe": "today 3-m",
       "interest_values": [
-        38,
-        45,
-        41,
-        30,
-        37,
-        37,
-        34,
-        40,
-        39,
-        31,
-        41,
-        31,
-        31,
-        35,
-        36,
-        34,
-        36,
-        37,
-        38,
-        34,
-        36,
-        36,
-        32,
-        35,
-        32,
-        33,
-        37,
-        42,
-        30,
-        47
+        60
       ],
-      "avg_interest": 37.8,
-      "peak_interest": 100,
-      "trend_direction": "declining",
-      "data_points": 92,
+      "avg_interest": 60,
+      "peak_interest": 60,
+      "trend_direction": "stable",
+      "data_points": 1,
       "related_queries": {
-        "rising": [
-          {
-            "query": "holydeer nano hydroxyapatite toothpaste",
-            "value": 100
-          }
-        ],
-        "top": [
-          {
-            "query": "hydroxyapatite toothpaste",
-            "value": 100
-          },
-          {
-            "query": "toothpaste",
-            "value": 100
-          },
-          {
-            "query": "boka",
-            "value": 17
-          },
-          {
-            "query": "boka toothpaste",
-            "value": 15
-          },
-          {
-            "query": "boka nano hydroxyapatite toothpaste",
-            "value": 15
-          },
-          {
-            "query": "best nano hydroxyapatite toothpaste",
-            "value": 10
-          },
-          {
-            "query": "what is nano hydroxyapatite",
-            "value": 9
-          },
-          {
-            "query": "nano hydroxyapatite vs hydroxyapatite",
-            "value": 8
-          },
-          {
-            "query": "10 nano hydroxyapatite",
-            "value": 6
-          },
-          {
-            "query": "mouthology nano hydroxyapatite toothpaste",
-            "value": 5
-          }
-        ]
+        "rising": [],
+        "top": []
       },
-      "source": "google_trends",
-      "fetched_at": "2026-12-16T04:09:51.251642+00:00"
+      "source": "signals_fallback",
+      "fetched_at": "2026-12-16T19:20:24.104300+00:00"
     },
     {
-      "keyword": "beet gummies",
+      "keyword": "Lottery Jackpot Strategy & Payout Calculator Suite",
       "category": "health",
       "google_category_id": 45,
       "geo": "global",
       "timeframe": "today 3-m",
       "interest_values": [
-        32,
-        0,
-        0,
-        24,
-        0,
-        28,
-        24,
-        0,
-        0,
-        0,
-        0,
-        0,
-        26,
-        18,
-        0,
-        18,
-        21,
-        21,
-        23,
-        21,
-        19,
-        19,
-        20,
-        17,
-        17,
-        18,
-        16,
-        17,
-        17,
-        27
+        60
       ],
-      "avg_interest": 16.3,
-      "peak_interest": 100,
-      "trend_direction": "declining",
-      "data_points": 92,
+      "avg_interest": 60,
+      "peak_interest": 60,
+      "trend_direction": "stable",
+      "data_points": 1,
       "related_queries": {
-        "rising": [
-          {
-            "query": "beet root gummies benefits",
-            "value": 50
-          },
-          {
-            "query": "beet gummies benefits",
-            "value": 50
-          }
-        ],
-        "top": [
-          {
-            "query": "beet root gummies",
-            "value": 100
-          },
-          {
-            "query": "beet gummies benefits",
-            "value": 18
-          },
-          {
-            "query": "beet root gummies benefits",
-            "value": 13
-          },
-          {
-            "query": "goli beet gummies",
-            "value": 8
-          },
-          {
-            "query": "beet gummies for blood pressure",
-            "value": 5
-          },
-          {
-            "query": "super beet gummies",
-            "value": 4
-          },
-          {
-            "query": "beet gummies walmart",
-            "value": 3
-          }
-        ]
+        "rising": [],
+        "top": []
       },
-      "source": "google_trends",
-      "fetched_at": "2026-12-16T04:09:55.817337+00:00"
+      "source": "signals_fallback",
+      "fetched_at": "2026-12-16T19:20:24.104324+00:00"
     },
     {
-      "keyword": "toe spacers",
+      "keyword": "Britney Spears Comeback & Nostalgia Media Network",
       "category": "health",
       "google_category_id": 45,
       "geo": "global",
       "timeframe": "today 3-m",
       "interest_values": [
-        24,
-        32,
-        29,
-        22,
-        23,
-        24,
-        24,
-        23,
-        22,
-        24,
-        26,
-        30,
-        23,
-        31,
-        28,
-        27,
-        23,
-        25,
-        28,
-        27,
-        25,
-        27,
-        24,
-        28,
-        27,
-        24,
-        29,
-        28,
-        20,
-        43
+        60
       ],
-      "avg_interest": 30.2,
-      "peak_interest": 100,
-      "trend_direction": "declining",
-      "data_points": 92,
+      "avg_interest": 60,
+      "peak_interest": 60,
+      "trend_direction": "stable",
+      "data_points": 1,
       "related_queries": {
         "rising": [],
         "top": []
       },
-      "source": "google_trends",
-      "fetched_at": "2026-12-16T04:10:00.272158+00:00"
+      "source": "signals_fallback",
+      "fetched_at": "2026-12-16T19:20:24.104331+00:00"
     },
     {
-      "keyword": "magnesium spray",
+      "keyword": "EV & Car News Deal Alert Service",
       "category": "health",
       "google_category_id": 45,
       "geo": "global",
       "timeframe": "today 3-m",
-      "interest_values": [],
-      "avg_interest": 0,
-      "peak_interest": 0,
-      "trend_direction": "error",
-      "data_points": 0,
-      "error": "The request failed: Google returned a response with code 429",
+      "interest_values": [
+        60
+      ],
+      "avg_interest": 60,
+      "peak_interest": 60,
+      "trend_direction": "stable",
+      "data_points": 1,
       "related_queries": {
         "rising": [],
         "top": []
       },
-      "source": "google_trends",
-      "fetched_at": "2026-12-16T04:10:04.964361+00:00"
+      "source": "signals_fallback",
+      "fetched_at": "2026-12-16T19:20:24.104337+00:00"
     },
     {
-      "keyword": "creatine gummies",
+      "keyword": "NYC Travel Recovery Content Engine",
       "category": "health",
       "google_category_id": 45,
       "geo": "global",
       "timeframe": "today 3-m",
-      "interest_values": [],
-      "avg_interest": 0,
-      "peak_interest": 0,
-      "trend_direction": "error",
-      "data_points": 0,
-      "error": "The request failed: Google returned a response with code 429",
+      "interest_values": [
+        60
+      ],
+      "avg_interest": 60,
+      "peak_interest": 60,
+      "trend_direction": "stable",
+      "data_points": 1,
       "related_queries": {
         "rising": [],
         "top": []
       },
-      "source": "google_trends",
-      "fetched_at": "2026-12-16T04:10:10.003485+00:00"
+      "source": "signals_fallback",
+      "fetched_at": "2026-12-16T19:20:24.104342+00:00"
     }
   ]
 }

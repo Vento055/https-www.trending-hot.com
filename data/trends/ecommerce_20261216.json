@@ -1,6 +1,6 @@
 {
   "category": "ecommerce",
-  "fetch_date": "2026-12-16T04:09:08.613752+00:00",
+  "fetch_date": "2026-12-16T19:19:44.027018+00:00",
   "total_keywords": 5,
   "source": "google_trends",
   "data": [
@@ -36,13 +36,13 @@
         0,
         0,
         0,
-        0,
+        6,
         0,
         0,
         0,
         0
       ],
-      "avg_interest": 1.1,
+      "avg_interest": 1.2,
       "peak_interest": 100,
       "trend_direction": "declining",
       "data_points": 92,
@@ -51,7 +51,7 @@
         "top": []
       },
       "source": "google_trends",
-      "fetched_at": "2026-12-16T04:08:47.630224+00:00"
+      "fetched_at": "2026-12-16T19:19:22.153844+00:00"
     },
     {
       "keyword": "social commerce",
@@ -61,23 +61,23 @@
       "timeframe": "today 3-m",
       "interest_values": [
         6,
+        3,
+        6,
+        5,
+        3,
+        3,
+        3,
         4,
         5,
+        2,
+        3,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
         5,
-        3,
-        3,
-        3,
-        4,
-        4,
-        2,
-        2,
-        3,
-        3,
-        4,
-        3,
-        4,
-        4,
-        4,
         2,
         2,
         4,
@@ -86,12 +86,12 @@
         4,
         4,
         3,
-        3,
-        5,
         4,
-        5
+        4,
+        4,
+        3
       ],
-      "avg_interest": 8.5,
+      "avg_interest": 8.7,
       "peak_interest": 100,
       "trend_direction": "declining",
       "data_points": 92,
@@ -99,27 +99,43 @@
         "rising": [
           {
             "query": "commerce social u of m",
-            "value": 6100
+            "value": 7350
           },
           {
-            "query": "ai video generator",
-            "value": 450
+            "query": "wellness gadgets",
+            "value": 850
           },
           {
-            "query": "what is social commerce",
-            "value": 110
+            "query": "digital side hustles",
+            "value": 750
           },
           {
-            "query": "ai agents",
-            "value": 110
+            "query": "tech gadgets 2025",
+            "value": 750
           },
           {
-            "query": "social commerce examples",
-            "value": 80
+            "query": "healthy cooking tools",
+            "value": 750
           },
           {
-            "query": "social commerce platforms",
-            "value": 50
+            "query": "ai personal assistant",
+            "value": 750
+          },
+          {
+            "query": "home fitness trends",
+            "value": 700
+          },
+          {
+            "query": "k-pop trending",
+            "value": 650
+          },
+          {
+            "query": "viral tiktok trends",
+            "value": 550
+          },
+          {
+            "query": "cooking",
+            "value": 400
           }
         ],
         "top": [
@@ -128,16 +144,12 @@
             "value": 100
           },
           {
-            "query": "social media commerce",
-            "value": 97
-          },
-          {
             "query": "social commerce trends",
-            "value": 54
+            "value": 55
           },
           {
-            "query": "social commerce instagram",
-            "value": 36
+            "query": "tiktok social commerce",
+            "value": 54
           },
           {
             "query": "social commerce meaning",
@@ -148,25 +160,29 @@
             "value": 23
           },
           {
-            "query": "social commerce platforms",
-            "value": 21
+            "query": "social commerce definition",
+            "value": 20
           },
           {
-            "query": "social commerce definition",
-            "value": 21
+            "query": "social commerce platforms",
+            "value": 20
+          },
+          {
+            "query": "cooking",
+            "value": 16
           },
           {
             "query": "ai agents",
             "value": 15
           },
           {
-            "query": "social commerce examples",
-            "value": 13
+            "query": "tech gadgets 2025",
+            "value": 14
           }
         ]
       },
       "source": "google_trends",
-      "fetched_at": "2026-12-16T04:08:53.526087+00:00"
+      "fetched_at": "2026-12-16T19:19:27.910488+00:00"
     },
     {
       "keyword": "cross border ecommerce",
@@ -191,10 +207,10 @@
         0,
         0,
         2,
-        1,
         2,
-        0,
-        1,
+        2,
+        2,
+        2,
         2,
         3,
         2,
@@ -202,11 +218,11 @@
         2,
         2,
         2,
-        2,
-        1,
-        0
+        3,
+        3,
+        1
       ],
-      "avg_interest": 3.5,
+      "avg_interest": 4.0,
       "peak_interest": 100,
       "trend_direction": "declining",
       "data_points": 92,
@@ -215,7 +231,7 @@
         "top": []
       },
       "source": "google_trends",
-      "fetched_at": "2026-12-16T04:08:58.430191+00:00"
+      "fetched_at": "2026-12-16T19:19:33.010203+00:00"
     },
     {
       "keyword": "bnpl",
@@ -226,19 +242,19 @@
       "interest_values": [
         22,
         24,
+        26,
         25,
-        24,
-        19,
-        15,
+        21,
+        17,
         22,
         17,
         21,
         20,
+        22,
         23,
-        23,
-        19,
         17,
-        24,
+        21,
+        23,
         21,
         21,
         20,
@@ -246,48 +262,48 @@
         15,
         20,
         22,
-        20,
-        21,
+        22,
+        22,
         20,
         21,
         16,
         19,
-        20,
-        18
+        25,
+        17
       ],
-      "avg_interest": 23.6,
+      "avg_interest": 23.7,
       "peak_interest": 100,
       "trend_direction": "declining",
       "data_points": 92,
       "related_queries": {
         "rising": [
           {
-            "query": "lgbi aptmo bnpl hub",
-            "value": 9250
+            "query": "cpc itd bnpl booking hub location",
+            "value": 6200
           },
           {
-            "query": "bnpl ahmedabad post office",
-            "value": 7850
-          },
-          {
-            "query": "bnpl full form in post office",
-            "value": 150
+            "query": "bengaluru gpo bnpl centre",
+            "value": 170
           },
           {
             "query": "bnpl shopee",
-            "value": 90
-          },
-          {
-            "query": "bnpl hub anna road",
-            "value": 80
+            "value": 110
           },
           {
             "query": "very bnpl",
+            "value": 60
+          },
+          {
+            "query": "jpmcb bnpl",
+            "value": 50
+          },
+          {
+            "query": "bnpl hub anna road",
             "value": 50
           },
           {
             "query": "bnpl hub",
-            "value": 40
+            "value": 50
           }
         ],
         "top": [
@@ -297,7 +313,7 @@
           },
           {
             "query": "bnpl hub",
-            "value": 62
+            "value": 64
           },
           {
             "query": "bnpl meaning",
@@ -305,36 +321,36 @@
           },
           {
             "query": "bnpl payment",
-            "value": 46
+            "value": 47
           },
           {
             "query": "bnpl shopee",
-            "value": 36
-          },
-          {
-            "query": "klarna",
-            "value": 31
-          },
-          {
-            "query": "buy now pay later",
-            "value": 30
-          },
-          {
-            "query": "bnpl account",
-            "value": 28
+            "value": 37
           },
           {
             "query": "bnpl apps",
             "value": 28
           },
           {
+            "query": "bnpl account",
+            "value": 28
+          },
+          {
+            "query": "bnpl loan",
+            "value": 27
+          },
+          {
             "query": "bnpl malaysia",
             "value": 27
+          },
+          {
+            "query": "bnpl uk",
+            "value": 25
           }
         ]
       },
       "source": "google_trends",
-      "fetched_at": "2026-12-16T04:09:03.534618+00:00"
+      "fetched_at": "2026-12-16T19:19:38.503174+00:00"
     },
     {
       "keyword": "headless commerce",
@@ -343,20 +359,20 @@
       "geo": "global",
       "timeframe": "today 3-m",
       "interest_values": [
+        4,
         0,
         0,
-        7,
         5,
         0,
         0,
-        4,
-        4,
-        0,
         0,
         0,
         0,
         0,
         4,
+        0,
+        0,
+        0,
         0,
         2,
         2,
@@ -372,9 +388,9 @@
         2,
         2,
         2,
-        2
+        1
       ],
-      "avg_interest": 7.1,
+      "avg_interest": 6.9,
       "peak_interest": 100,
       "trend_direction": "declining",
       "data_points": 92,
@@ -385,16 +401,16 @@
             "value": 100
           },
           {
-            "query": "composable commerce",
-            "value": 100
+            "query": "headless commerce solutions",
+            "value": 80
           },
           {
             "query": "headless commerce architecture",
-            "value": 90
+            "value": 80
           },
           {
-            "query": "headless commerce solutions",
-            "value": 70
+            "query": "headless commerce solution",
+            "value": 60
           }
         ],
         "top": [
@@ -404,44 +420,28 @@
           },
           {
             "query": "headless commerce platform",
-            "value": 69
-          },
-          {
-            "query": "composable commerce",
-            "value": 56
-          },
-          {
-            "query": "nordpass",
-            "value": 54
+            "value": 65
           },
           {
             "query": "headless commerce architecture",
             "value": 51
           },
           {
-            "query": "hostinger",
-            "value": 32
-          },
-          {
             "query": "headless commerce platforms",
             "value": 28
           },
           {
-            "query": "nordvpn promo",
-            "value": 23
+            "query": "headless commerce solutions",
+            "value": 17
           },
           {
-            "query": "nordpass app",
-            "value": 20
-          },
-          {
-            "query": "nordpass coupon",
-            "value": 20
+            "query": "headless commerce solution",
+            "value": 14
           }
         ]
       },
       "source": "google_trends",
-      "fetched_at": "2026-12-16T04:09:08.613432+00:00"
+      "fetched_at": "2026-12-16T19:19:44.026662+00:00"
     }
   ]
 }
