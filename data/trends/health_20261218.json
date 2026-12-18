@@ -1,0 +1,345 @@
+{
+  "category": "health",
+  "fetch_date": "2026-12-18T15:40:03.827693+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        42,
+        36,
+        38,
+        35,
+        35,
+        42,
+        42,
+        34,
+        40,
+        30,
+        32,
+        37,
+        38,
+        33,
+        32,
+        38,
+        39,
+        35,
+        37,
+        36,
+        32,
+        37,
+        33,
+        34,
+        38,
+        43,
+        35,
+        38,
+        38,
+        36
+      ],
+      "avg_interest": 39.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "lumineux toothpaste",
+            "value": 90
+          }
+        ],
+        "top": [
+          {
+            "query": "fluoride toothpaste",
+            "value": 100
+          },
+          {
+            "query": "toothpaste with hydroxyapatite",
+            "value": 94
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 60
+          },
+          {
+            "query": "what is nano hydroxyapatite",
+            "value": 56
+          },
+          {
+            "query": "10 nano hydroxyapatite",
+            "value": 38
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 30
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 30
+          },
+          {
+            "query": "fluoride vs nano hydroxyapatite",
+            "value": 22
+          },
+          {
+            "query": "does nano hydroxyapatite work",
+            "value": 20
+          },
+          {
+            "query": "davids nano hydroxyapatite toothpaste",
+            "value": 19
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-18T15:39:43.281319+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        85,
+        72,
+        71,
+        74,
+        0,
+        0,
+        59,
+        71,
+        56,
+        0,
+        0,
+        73,
+        66,
+        68,
+        61,
+        58,
+        56,
+        58,
+        54,
+        50,
+        52,
+        47,
+        51,
+        59,
+        57,
+        58,
+        38
+      ],
+      "avg_interest": 46.5,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "beet root gummies benefits",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet root",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 18
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 13
+          },
+          {
+            "query": "beet gummies for blood pressure",
+            "value": 5
+          },
+          {
+            "query": "beet gummies walmart",
+            "value": 4
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-18T15:39:48.766385+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        17,
+        23,
+        23,
+        19,
+        16,
+        20,
+        26,
+        19,
+        22,
+        22,
+        23,
+        24,
+        21,
+        12,
+        24,
+        21,
+        24,
+        22,
+        22,
+        23,
+        20,
+        24,
+        23,
+        21,
+        25,
+        24,
+        21,
+        28,
+        25,
+        26
+      ],
+      "avg_interest": 25.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "squat university toe spacers",
+            "value": 1400
+          }
+        ],
+        "top": [
+          {
+            "query": "best toe spacers",
+            "value": 100
+          },
+          {
+            "query": "toe shoes",
+            "value": 100
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 93
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 84
+          },
+          {
+            "query": "gel toe spacers",
+            "value": 80
+          },
+          {
+            "query": "amazon toe spacers",
+            "value": 74
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 60
+          },
+          {
+            "query": "toe spacers benefits",
+            "value": 58
+          },
+          {
+            "query": "toe spacers for shoes",
+            "value": 45
+          },
+          {
+            "query": "do toe spacers work",
+            "value": 41
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-18T15:39:53.951318+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        32,
+        28,
+        33,
+        27,
+        33,
+        31,
+        23,
+        22,
+        25,
+        27,
+        28,
+        28,
+        27,
+        32,
+        27,
+        27,
+        30,
+        30,
+        30,
+        31,
+        29,
+        29,
+        27,
+        31,
+        33,
+        31,
+        31,
+        32,
+        31,
+        35
+      ],
+      "avg_interest": 36.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-18T15:39:58.937710+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-18T15:40:03.827329+00:00"
+    }
+  ]
+}
