@@ -1,0 +1,424 @@
+{
+  "category": "ecommerce",
+  "fetch_date": "2026-12-19T14:55:04.235295+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "shopify ecosystem",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "unknown",
+      "data_points": 0,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-19T14:54:44.270418+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        5,
+        3,
+        3,
+        3,
+        3,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        3,
+        4,
+        5,
+        5,
+        2,
+        2,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2
+      ],
+      "avg_interest": 8.0,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "hc andersen født",
+            "value": 22850
+          },
+          {
+            "query": "how to bake a cake",
+            "value": 18800
+          },
+          {
+            "query": "how to make sushi",
+            "value": 13750
+          },
+          {
+            "query": "email marketing for restaurants",
+            "value": 13150
+          },
+          {
+            "query": "top tourist attractions in paris",
+            "value": 12350
+          },
+          {
+            "query": "what is a roth ira",
+            "value": 9750
+          },
+          {
+            "query": "president taft’s passage of the mann-elkins act in 1910 continued roosevelt’s legacy of railroad reform by strengthening the interstate commerce commission. establishing the interstate commerce commission. continuing to lower railroad rates. reestablishing the practice of giving rebates to large companies.",
+            "value": 8050
+          },
+          {
+            "query": "commerce social u of m",
+            "value": 6300
+          },
+          {
+            "query": "wellness gadgets",
+            "value": 950
+          },
+          {
+            "query": "ai personal assistant",
+            "value": 900
+          }
+        ],
+        "top": [
+          {
+            "query": "what is social commerce",
+            "value": 100
+          },
+          {
+            "query": "what is commerce",
+            "value": 100
+          },
+          {
+            "query": "social media",
+            "value": 93
+          },
+          {
+            "query": "social commerce trends",
+            "value": 54
+          },
+          {
+            "query": "social security",
+            "value": 44
+          },
+          {
+            "query": "social media marketing",
+            "value": 24
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 24
+          },
+          {
+            "query": "social commerce platform",
+            "value": 23
+          },
+          {
+            "query": "social commerce definition",
+            "value": 19
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 19
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-19T14:54:49.380499+00:00"
+    },
+    {
+      "keyword": "cross border ecommerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        3,
+        2,
+        1,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "avg_interest": 3.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-19T14:54:54.081736+00:00"
+    },
+    {
+      "keyword": "bnpl",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        25,
+        21,
+        16,
+        23,
+        18,
+        21,
+        22,
+        24,
+        23,
+        19,
+        21,
+        24,
+        23,
+        23,
+        21,
+        20,
+        16,
+        22,
+        23,
+        22,
+        23,
+        21,
+        22,
+        17,
+        20,
+        26,
+        20,
+        20,
+        20,
+        19
+      ],
+      "avg_interest": 24.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "cpc itd bnpl booking hub location",
+            "value": 6650
+          },
+          {
+            "query": "lgbi aptmo bnpl hub",
+            "value": 6350
+          },
+          {
+            "query": "bnpl ahmedabad post office",
+            "value": 350
+          },
+          {
+            "query": "bpc bnpl sp hub pbc kashmere gate",
+            "value": 250
+          },
+          {
+            "query": "bnpl full form in post office",
+            "value": 250
+          },
+          {
+            "query": "bengaluru gpo bnpl centre",
+            "value": 190
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 110
+          },
+          {
+            "query": "bnpl hub anna road",
+            "value": 80
+          },
+          {
+            "query": "very bnpl",
+            "value": 50
+          },
+          {
+            "query": "bnpl hub",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "what is bnpl",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub",
+            "value": 64
+          },
+          {
+            "query": "bnpl meaning",
+            "value": 53
+          },
+          {
+            "query": "bnpl payment",
+            "value": 45
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 38
+          },
+          {
+            "query": "bnpl apps",
+            "value": 29
+          },
+          {
+            "query": "bnpl account",
+            "value": 28
+          },
+          {
+            "query": "bnpl malaysia",
+            "value": 27
+          },
+          {
+            "query": "bnpl loan",
+            "value": 25
+          },
+          {
+            "query": "bnpl uk",
+            "value": 22
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-19T14:54:59.238994+00:00"
+    },
+    {
+      "keyword": "headless commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        4,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        2
+      ],
+      "avg_interest": 6.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "headless commerce solutions",
+            "value": 110
+          },
+          {
+            "query": "what is headless commerce",
+            "value": 100
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 90
+          },
+          {
+            "query": "headless commerce platforms",
+            "value": 70
+          }
+        ],
+        "top": [
+          {
+            "query": "what is headless commerce",
+            "value": 100
+          },
+          {
+            "query": "headless commerce platform",
+            "value": 64
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 51
+          },
+          {
+            "query": "headless commerce platforms",
+            "value": 34
+          },
+          {
+            "query": "headless commerce solutions",
+            "value": 19
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-19T14:55:04.234950+00:00"
+    }
+  ]
+}
