@@ -1,0 +1,391 @@
+{
+  "category": "tech",
+  "fetch_date": "2026-12-20T15:04:07.476588+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "ai coding agents",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        9,
+        8,
+        9,
+        9,
+        10,
+        5,
+        14,
+        10,
+        15,
+        12,
+        10,
+        7,
+        9,
+        9,
+        9,
+        8,
+        8,
+        10,
+        9,
+        10,
+        9,
+        8,
+        9,
+        10,
+        10,
+        11,
+        12,
+        11,
+        11,
+        15
+      ],
+      "avg_interest": 13.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "byteask c++ ai coding agents",
+            "value": 100650
+          }
+        ],
+        "top": [
+          {
+            "query": "cursor",
+            "value": 100
+          },
+          {
+            "query": "cursor ai",
+            "value": 100
+          },
+          {
+            "query": "vibe coding",
+            "value": 96
+          },
+          {
+            "query": "byteask c++ ai coding agents",
+            "value": 26
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-20T15:03:49.101388+00:00"
+    },
+    {
+      "keyword": "webgpu",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        13,
+        17,
+        12,
+        14,
+        11,
+        13,
+        12,
+        16,
+        16,
+        16,
+        9,
+        12,
+        16,
+        13,
+        17,
+        14,
+        14,
+        14,
+        13,
+        13,
+        14,
+        15,
+        15,
+        14,
+        13,
+        13,
+        13,
+        13,
+        12,
+        12
+      ],
+      "avg_interest": 19.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "webgpu is switched on in this browser but it found no usable graphics adapter. check that hardware acceleration is on in the browser settings and the graphics driver is up to date. remote desktop and virtual machines often have no gpu for the browser.",
+            "value": 48350
+          },
+          {
+            "query": "your browser does not support webgpu",
+            "value": 18550
+          },
+          {
+            "query": "firefox webgpu",
+            "value": 90
+          },
+          {
+            "query": "webgl vs webgpu",
+            "value": 70
+          },
+          {
+            "query": "threejs webgpu",
+            "value": 70
+          },
+          {
+            "query": "webgpu chrome",
+            "value": 60
+          },
+          {
+            "query": "webgpu games",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "webgpu chrome",
+            "value": 100
+          },
+          {
+            "query": "webgpu support",
+            "value": 73
+          },
+          {
+            "query": "firefox webgpu",
+            "value": 68
+          },
+          {
+            "query": "what is webgpu",
+            "value": 45
+          },
+          {
+            "query": "webgpu github",
+            "value": 42
+          },
+          {
+            "query": "webgpu games",
+            "value": 37
+          },
+          {
+            "query": "webgpu test",
+            "value": 32
+          },
+          {
+            "query": "webgl vs webgpu",
+            "value": 26
+          },
+          {
+            "query": "safari webgpu",
+            "value": 23
+          },
+          {
+            "query": "rust webgpu",
+            "value": 19
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-20T15:03:53.866871+00:00"
+    },
+    {
+      "keyword": "rust programming 2026",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        0,
+        2,
+        4
+      ],
+      "avg_interest": 3.0,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-20T15:03:58.268113+00:00"
+    },
+    {
+      "keyword": "htmx",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        15,
+        18,
+        26,
+        27,
+        21,
+        20,
+        22,
+        34,
+        18,
+        15,
+        23,
+        17,
+        18,
+        23,
+        12,
+        15,
+        18,
+        19,
+        18,
+        21,
+        16,
+        14,
+        16,
+        14,
+        13,
+        14,
+        13,
+        8,
+        8
+      ],
+      "avg_interest": 23.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "htmx vs react",
+            "value": 110
+          },
+          {
+            "query": "htmx golang",
+            "value": 70
+          },
+          {
+            "query": "fastapi htmx",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "go htmx",
+            "value": 100
+          },
+          {
+            "query": "django htmx",
+            "value": 92
+          },
+          {
+            "query": "what is htmx",
+            "value": 76
+          },
+          {
+            "query": "htmx golang",
+            "value": 54
+          },
+          {
+            "query": "htmx vs react",
+            "value": 50
+          },
+          {
+            "query": "fastapi htmx",
+            "value": 40
+          },
+          {
+            "query": "htmx components",
+            "value": 24
+          },
+          {
+            "query": "htmx examples",
+            "value": 22
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-20T15:04:02.996394+00:00"
+    },
+    {
+      "keyword": "notion plugins",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        56,
+        69,
+        100,
+        56,
+        82,
+        52,
+        63,
+        49,
+        59,
+        0,
+        65,
+        45,
+        59,
+        44,
+        0
+      ],
+      "avg_interest": 8.7,
+      "peak_interest": 100,
+      "trend_direction": "rising",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-20T15:04:07.476216+00:00"
+    }
+  ]
+}
