@@ -1,0 +1,450 @@
+{
+  "category": "health",
+  "fetch_date": "2026-12-21T18:41:07.304098+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        36,
+        36,
+        44,
+        47,
+        35,
+        44,
+        31,
+        33,
+        40,
+        40,
+        30,
+        37,
+        47,
+        45,
+        45,
+        39,
+        39,
+        34,
+        39,
+        34,
+        36,
+        40,
+        44,
+        37,
+        40,
+        41,
+        40,
+        41,
+        43,
+        35
+      ],
+      "avg_interest": 40.5,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "nano hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 10
+          },
+          {
+            "query": "what is nano hydroxyapatite",
+            "value": 9
+          },
+          {
+            "query": "10 nano hydroxyapatite",
+            "value": 6
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "fluoride vs nano hydroxyapatite",
+            "value": 4
+          },
+          {
+            "query": "does nano hydroxyapatite work",
+            "value": 3
+          },
+          {
+            "query": "davids nano hydroxyapatite toothpaste",
+            "value": 3
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-21T18:40:47.757239+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [
+          {
+            "query": "beet root gummies benefits",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 18
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 14
+          },
+          {
+            "query": "super beet gummies",
+            "value": 4
+          },
+          {
+            "query": "beet gummies for blood pressure",
+            "value": 4
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-21T18:40:52.435176+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        23,
+        30,
+        33,
+        26,
+        30,
+        32,
+        34,
+        30,
+        28,
+        32,
+        23,
+        31,
+        28,
+        45,
+        26,
+        33,
+        35,
+        31,
+        36,
+        36,
+        33,
+        37,
+        36,
+        31,
+        42,
+        36,
+        40,
+        35,
+        41,
+        31
+      ],
+      "avg_interest": 37.8,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "squat university toe spacers",
+            "value": 1350
+          },
+          {
+            "query": "toe spacer",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "bunions",
+            "value": 100
+          },
+          {
+            "query": "best toe spacers",
+            "value": 78
+          },
+          {
+            "query": "toe shoes",
+            "value": 77
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 71
+          },
+          {
+            "query": "bunion",
+            "value": 65
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 65
+          },
+          {
+            "query": "toe spacers amazon",
+            "value": 56
+          },
+          {
+            "query": "toe separators",
+            "value": 51
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 50
+          },
+          {
+            "query": "toe spacers benefits",
+            "value": 45
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-21T18:40:56.967527+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        26,
+        33,
+        29,
+        21,
+        22,
+        25,
+        26,
+        26,
+        27,
+        26,
+        31,
+        26,
+        27,
+        29,
+        29,
+        29,
+        30,
+        28,
+        29,
+        27,
+        29,
+        32,
+        30,
+        30,
+        31,
+        31,
+        34,
+        33,
+        32,
+        30
+      ],
+      "avg_interest": 34.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "magnesium foot spray for sleep",
+            "value": 150
+          },
+          {
+            "query": "magnesium spray dm",
+            "value": 110
+          },
+          {
+            "query": "does magnesium spray work",
+            "value": 40
+          },
+          {
+            "query": "does magnesium spray help you sleep",
+            "value": 40
+          },
+          {
+            "query": "cymbiotika magnesium spray",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "magnesium oil spray",
+            "value": 100
+          },
+          {
+            "query": "sleep spray",
+            "value": 75
+          },
+          {
+            "query": "magnesium sleep",
+            "value": 75
+          },
+          {
+            "query": "magnesium sleep spray",
+            "value": 74
+          },
+          {
+            "query": "teals magnesium spray",
+            "value": 54
+          },
+          {
+            "query": "magnesium for sleep",
+            "value": 44
+          },
+          {
+            "query": "magnesium body spray",
+            "value": 39
+          },
+          {
+            "query": "magnesium glycinate spray",
+            "value": 39
+          },
+          {
+            "query": "best magnesium spray",
+            "value": 36
+          },
+          {
+            "query": "magnesium spray benefits",
+            "value": 29
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-21T18:41:02.099889+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [
+          {
+            "query": "oxyshred",
+            "value": 120
+          },
+          {
+            "query": "oxyshred creatine gummies",
+            "value": 120
+          },
+          {
+            "query": "oxyshred gummies",
+            "value": 110
+          },
+          {
+            "query": "are creatine gummies as effective as powder",
+            "value": 100
+          },
+          {
+            "query": "creatine gummies chemist warehouse",
+            "value": 70
+          },
+          {
+            "query": "are creatine gummies as good as powder",
+            "value": 70
+          },
+          {
+            "query": "esn creatine gummies",
+            "value": 60
+          },
+          {
+            "query": "bear balanced creatine gummies review",
+            "value": 60
+          },
+          {
+            "query": "are creatine gummies effective",
+            "value": 60
+          },
+          {
+            "query": "do creatine gummies work as well as powder",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "best creatine",
+            "value": 100
+          },
+          {
+            "query": "best creatine gummies",
+            "value": 100
+          },
+          {
+            "query": "creatine monohydrate gummies",
+            "value": 91
+          },
+          {
+            "query": "creatine monohydrate",
+            "value": 91
+          },
+          {
+            "query": "create creatine gummies",
+            "value": 84
+          },
+          {
+            "query": "create gummies",
+            "value": 84
+          },
+          {
+            "query": "create",
+            "value": 84
+          },
+          {
+            "query": "create creatine",
+            "value": 84
+          },
+          {
+            "query": "creatine powder",
+            "value": 78
+          },
+          {
+            "query": "arrae",
+            "value": 50
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-21T18:41:07.303724+00:00"
+    }
+  ]
+}
