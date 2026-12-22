@@ -1,0 +1,463 @@
+{
+  "category": "ecommerce",
+  "fetch_date": "2026-12-22T16:32:05.255770+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "shopify ecosystem",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avg_interest": 1.1,
+      "peak_interest": 100,
+      "trend_direction": "rising",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:31:43.885546+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        8,
+        12,
+        17,
+        6,
+        8,
+        8,
+        7,
+        15,
+        16,
+        13,
+        17,
+        19,
+        8,
+        9,
+        15,
+        12,
+        11,
+        12,
+        15,
+        12,
+        12,
+        15,
+        15,
+        12,
+        10,
+        9,
+        6,
+        7,
+        10,
+        10
+      ],
+      "avg_interest": 19.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "commerce social u of m",
+            "value": 14000
+          },
+          {
+            "query": "aura points / aura slang",
+            "value": 1000
+          },
+          {
+            "query": "minimalist lifestyle trend",
+            "value": 950
+          },
+          {
+            "query": "ai personal assistant",
+            "value": 900
+          },
+          {
+            "query": "home fitness trends",
+            "value": 850
+          },
+          {
+            "query": "viral tiktok trends",
+            "value": 650
+          },
+          {
+            "query": "ai video generator",
+            "value": 650
+          },
+          {
+            "query": "influencer marketing trends",
+            "value": 400
+          },
+          {
+            "query": "ai agents",
+            "value": 150
+          },
+          {
+            "query": "what is social commerce",
+            "value": 120
+          }
+        ],
+        "top": [
+          {
+            "query": "what is social commerce",
+            "value": 100
+          },
+          {
+            "query": "social commerce trends",
+            "value": 54
+          },
+          {
+            "query": "social commerce instagram",
+            "value": 30
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 22
+          },
+          {
+            "query": "social commerce platform",
+            "value": 22
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 19
+          },
+          {
+            "query": "social commerce definition",
+            "value": 19
+          },
+          {
+            "query": "ai agents",
+            "value": 17
+          },
+          {
+            "query": "influencer marketing trends",
+            "value": 15
+          },
+          {
+            "query": "home fitness trends",
+            "value": 15
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:31:49.706344+00:00"
+    },
+    {
+      "keyword": "cross border ecommerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        5,
+        2,
+        5,
+        4,
+        7,
+        8,
+        7,
+        6,
+        4,
+        4,
+        4,
+        5,
+        4,
+        5
+      ],
+      "avg_interest": 4.0,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:31:54.716160+00:00"
+    },
+    {
+      "keyword": "bnpl",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        49,
+        40,
+        48,
+        47,
+        52,
+        52,
+        41,
+        47,
+        52,
+        52,
+        50,
+        45,
+        48,
+        32,
+        52,
+        55,
+        48,
+        51,
+        46,
+        49,
+        37,
+        44,
+        55,
+        45,
+        46,
+        45,
+        38,
+        37,
+        43,
+        55
+      ],
+      "avg_interest": 49.7,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "cpc itd bnpl booking hub location",
+            "value": 5100
+          },
+          {
+            "query": "bnpl ahmedabad post office",
+            "value": 200
+          },
+          {
+            "query": "bengaluru gpo bnpl centre",
+            "value": 170
+          },
+          {
+            "query": "lgbi aptmo bnpl hub",
+            "value": 160
+          },
+          {
+            "query": "what does bnpl stand for",
+            "value": 150
+          },
+          {
+            "query": "gpo bnpl centre",
+            "value": 150
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub anna road",
+            "value": 90
+          },
+          {
+            "query": "jpmcb bnpl",
+            "value": 60
+          },
+          {
+            "query": "bnpl hub",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "what is bnpl",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub",
+            "value": 69
+          },
+          {
+            "query": "bnpl meaning",
+            "value": 57
+          },
+          {
+            "query": "bnpl payment",
+            "value": 45
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 40
+          },
+          {
+            "query": "buy now pay later",
+            "value": 31
+          },
+          {
+            "query": "bnpl apps",
+            "value": 29
+          },
+          {
+            "query": "bnpl account",
+            "value": 29
+          },
+          {
+            "query": "bnpl loan",
+            "value": 29
+          },
+          {
+            "query": "bnpl malaysia",
+            "value": 27
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:32:00.056143+00:00"
+    },
+    {
+      "keyword": "headless commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        6,
+        5,
+        7,
+        5,
+        6,
+        6,
+        5,
+        4,
+        5,
+        9,
+        6,
+        6,
+        4,
+        5
+      ],
+      "avg_interest": 8.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "what is headless commerce",
+            "value": 130
+          },
+          {
+            "query": "headless commerce solutions",
+            "value": 130
+          },
+          {
+            "query": "headless commerce platforms",
+            "value": 110
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 110
+          },
+          {
+            "query": "headless commerce solution",
+            "value": 80
+          }
+        ],
+        "top": [
+          {
+            "query": "what is headless commerce",
+            "value": 100
+          },
+          {
+            "query": "headless commerce platform",
+            "value": 64
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 50
+          },
+          {
+            "query": "headless commerce platforms",
+            "value": 37
+          },
+          {
+            "query": "headless commerce solutions",
+            "value": 19
+          },
+          {
+            "query": "headless commerce solution",
+            "value": 16
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:32:05.255440+00:00"
+    }
+  ]
+}

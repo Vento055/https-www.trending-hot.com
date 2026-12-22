@@ -1,0 +1,411 @@
+{
+  "category": "tech",
+  "fetch_date": "2026-12-22T16:30:59.020441+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "ai coding agents",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        31,
+        37,
+        36,
+        30,
+        41,
+        30,
+        48,
+        51,
+        29,
+        23,
+        36,
+        34,
+        32,
+        31,
+        32,
+        34,
+        31,
+        35,
+        30,
+        30,
+        30,
+        34,
+        33,
+        36,
+        39,
+        38,
+        37,
+        40,
+        45,
+        62
+      ],
+      "avg_interest": 40.0,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "byteask c++ ai coding agents",
+            "value": 91300
+          }
+        ],
+        "top": [
+          {
+            "query": "best coding ai",
+            "value": 100
+          },
+          {
+            "query": "best coding agents",
+            "value": 100
+          },
+          {
+            "query": "byteask c++ ai coding agents",
+            "value": 4
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:30:38.415077+00:00"
+    },
+    {
+      "keyword": "webgpu",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        37,
+        42,
+        37,
+        41,
+        33,
+        44,
+        32,
+        39,
+        28,
+        39,
+        39,
+        37,
+        40,
+        31,
+        35,
+        39,
+        35,
+        36,
+        37,
+        39,
+        41,
+        39,
+        35,
+        35,
+        35,
+        36,
+        32,
+        33,
+        37,
+        37
+      ],
+      "avg_interest": 47.5,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "webgpu is switched on in this browser but it found no usable graphics adapter. check that hardware acceleration is on in the browser settings and the graphics driver is up to date. remote desktop and virtual machines often have no gpu for the browser.",
+            "value": 66550
+          },
+          {
+            "query": "your browser does not support webgpu",
+            "value": 26250
+          },
+          {
+            "query": "webgpu firefox",
+            "value": 110
+          },
+          {
+            "query": "webgpu vs webgl",
+            "value": 100
+          },
+          {
+            "query": "webgpu chrome",
+            "value": 70
+          },
+          {
+            "query": "webgpu games",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "webgpu chrome",
+            "value": 100
+          },
+          {
+            "query": "webgpu support",
+            "value": 71
+          },
+          {
+            "query": "webgpu firefox",
+            "value": 68
+          },
+          {
+            "query": "what is webgpu",
+            "value": 42
+          },
+          {
+            "query": "webgpu github",
+            "value": 41
+          },
+          {
+            "query": "webgpu games",
+            "value": 37
+          },
+          {
+            "query": "webgpu test",
+            "value": 33
+          },
+          {
+            "query": "webgpu vs webgl",
+            "value": 26
+          },
+          {
+            "query": "webassembly",
+            "value": 21
+          },
+          {
+            "query": "safari webgpu",
+            "value": 21
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:30:43.666553+00:00"
+    },
+    {
+      "keyword": "rust programming 2026",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        10,
+        8,
+        13,
+        0,
+        8,
+        12,
+        12,
+        0,
+        22,
+        9,
+        13,
+        11,
+        10,
+        0
+      ],
+      "avg_interest": 2.7,
+      "peak_interest": 100,
+      "trend_direction": "rising",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:30:48.629506+00:00"
+    },
+    {
+      "keyword": "htmx",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        39,
+        54,
+        57,
+        46,
+        42,
+        48,
+        57,
+        39,
+        26,
+        43,
+        37,
+        32,
+        38,
+        0,
+        37,
+        37,
+        36,
+        36,
+        41,
+        30,
+        26,
+        31,
+        27,
+        24,
+        27,
+        25,
+        16,
+        16,
+        25,
+        25
+      ],
+      "avg_interest": 40.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "hono htmx",
+            "value": 450
+          },
+          {
+            "query": "que es htmx",
+            "value": 190
+          },
+          {
+            "query": "htmx vs alpine",
+            "value": 170
+          },
+          {
+            "query": "htmx rust",
+            "value": 130
+          },
+          {
+            "query": "golang htmx",
+            "value": 110
+          },
+          {
+            "query": "htmx 4.0",
+            "value": 90
+          },
+          {
+            "query": "fastapi htmx",
+            "value": 60
+          },
+          {
+            "query": "htmx components",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "htmx go",
+            "value": 100
+          },
+          {
+            "query": "what is htmx",
+            "value": 86
+          },
+          {
+            "query": "golang htmx",
+            "value": 60
+          },
+          {
+            "query": "htmx python",
+            "value": 56
+          },
+          {
+            "query": "htmx rust",
+            "value": 43
+          },
+          {
+            "query": "fastapi htmx",
+            "value": 42
+          },
+          {
+            "query": "htmx components",
+            "value": 29
+          },
+          {
+            "query": "hono htmx",
+            "value": 25
+          },
+          {
+            "query": "htmx examples",
+            "value": 21
+          },
+          {
+            "query": "que es htmx",
+            "value": 17
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:30:53.703937+00:00"
+    },
+    {
+      "keyword": "notion plugins",
+      "category": "tech",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        11,
+        15,
+        10,
+        8,
+        8,
+        12,
+        0,
+        8,
+        9,
+        10,
+        0,
+        10,
+        0,
+        0
+      ],
+      "avg_interest": 2.4,
+      "peak_interest": 100,
+      "trend_direction": "rising",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-22T16:30:59.020120+00:00"
+    }
+  ]
+}
