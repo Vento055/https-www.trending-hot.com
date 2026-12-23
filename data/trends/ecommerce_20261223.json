@@ -1,0 +1,305 @@
+{
+  "category": "ecommerce",
+  "fetch_date": "2026-12-23T16:20:40.167713+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "shopify ecosystem",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avg_interest": 1.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:20:17.384594+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        15,
+        19,
+        7,
+        9,
+        8,
+        8,
+        17,
+        16,
+        13,
+        20,
+        22,
+        10,
+        9,
+        18,
+        15,
+        13,
+        14,
+        18,
+        14,
+        14,
+        18,
+        17,
+        14,
+        11,
+        10,
+        7,
+        8,
+        12,
+        13,
+        17
+      ],
+      "avg_interest": 21.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "commerce social u of m",
+            "value": 14200
+          },
+          {
+            "query": "streaming shows trending",
+            "value": 1200
+          },
+          {
+            "query": "ai image enhancer",
+            "value": 1150
+          },
+          {
+            "query": "aura points / aura slang",
+            "value": 1050
+          },
+          {
+            "query": "ai personal assistant",
+            "value": 1050
+          },
+          {
+            "query": "ai video generator",
+            "value": 700
+          },
+          {
+            "query": "viral tiktok trends",
+            "value": 700
+          },
+          {
+            "query": "cooking",
+            "value": 500
+          },
+          {
+            "query": "influencer marketing trends",
+            "value": 450
+          },
+          {
+            "query": "what is social commerce",
+            "value": 120
+          }
+        ],
+        "top": [
+          {
+            "query": "what is social commerce",
+            "value": 100
+          },
+          {
+            "query": "social media commerce",
+            "value": 94
+          },
+          {
+            "query": "social commerce trends",
+            "value": 55
+          },
+          {
+            "query": "social commerce instagram",
+            "value": 29
+          },
+          {
+            "query": "social commerce platform",
+            "value": 22
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 22
+          },
+          {
+            "query": "cooking",
+            "value": 18
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 18
+          },
+          {
+            "query": "social commerce definition",
+            "value": 18
+          },
+          {
+            "query": "ai personal assistant",
+            "value": 16
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:20:23.206765+00:00"
+    },
+    {
+      "keyword": "cross border ecommerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        7,
+        12,
+        8,
+        13,
+        16,
+        10,
+        8,
+        10,
+        8,
+        9,
+        11,
+        11,
+        7,
+        8
+      ],
+      "avg_interest": 6.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:20:28.964245+00:00"
+    },
+    {
+      "keyword": "bnpl",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        40,
+        50,
+        47,
+        51,
+        54,
+        41,
+        44,
+        54,
+        52,
+        50,
+        43,
+        45,
+        30,
+        54,
+        60,
+        47,
+        51,
+        46,
+        49,
+        37,
+        44,
+        58,
+        45,
+        46,
+        44,
+        40,
+        36,
+        43,
+        47,
+        46
+      ],
+      "avg_interest": 49.2,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:20:35.891075+00:00"
+    },
+    {
+      "keyword": "headless commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:20:40.167337+00:00"
+    }
+  ]
+}

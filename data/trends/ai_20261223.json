@@ -1,0 +1,538 @@
+{
+  "category": "ai",
+  "fetch_date": "2026-12-23T16:20:07.680711+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "ai coding agents",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        40,
+        40,
+        34,
+        53,
+        43,
+        57,
+        57,
+        32,
+        26,
+        40,
+        33,
+        29,
+        37,
+        37,
+        47,
+        35,
+        39,
+        34,
+        33,
+        34,
+        39,
+        38,
+        42,
+        45,
+        42,
+        44,
+        46,
+        49,
+        61,
+        66
+      ],
+      "avg_interest": 44.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "cheapest flights to tokyo",
+            "value": 59550
+          },
+          {
+            "query": "how to make sushi",
+            "value": 45500
+          }
+        ],
+        "top": [
+          {
+            "query": "best ai coding agents",
+            "value": 100
+          },
+          {
+            "query": "best coding ai",
+            "value": 100
+          },
+          {
+            "query": "best coding agents",
+            "value": 100
+          },
+          {
+            "query": "claude code",
+            "value": 28
+          },
+          {
+            "query": "codex",
+            "value": 18
+          },
+          {
+            "query": "cursor ai",
+            "value": 15
+          },
+          {
+            "query": "cursor",
+            "value": 15
+          },
+          {
+            "query": "vibe coding",
+            "value": 15
+          },
+          {
+            "query": "opencode",
+            "value": 10
+          },
+          {
+            "query": "cheapest flights to tokyo",
+            "value": 2
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:19:45.269221+00:00"
+    },
+    {
+      "keyword": "ai video generation",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        34,
+        33,
+        33,
+        32,
+        33,
+        30,
+        32,
+        32,
+        37,
+        34,
+        36,
+        29,
+        31,
+        31,
+        33,
+        33,
+        32,
+        32,
+        32,
+        32,
+        31,
+        35,
+        35,
+        37,
+        38,
+        41,
+        41,
+        49,
+        40,
+        45
+      ],
+      "avg_interest": 45.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "which ai is best for video generation",
+            "value": 300
+          },
+          {
+            "query": "best free ai for video generation",
+            "value": 110
+          },
+          {
+            "query": "free ai for video generation",
+            "value": 110
+          },
+          {
+            "query": "ai for video generation",
+            "value": 80
+          },
+          {
+            "query": "best ai for video generation",
+            "value": 80
+          },
+          {
+            "query": "free video generation ai",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "ai for video generation",
+            "value": 100
+          },
+          {
+            "query": "best ai video generation",
+            "value": 61
+          },
+          {
+            "query": "free video generation ai",
+            "value": 58
+          },
+          {
+            "query": "best ai for video generation",
+            "value": 38
+          },
+          {
+            "query": "video generation ai tools",
+            "value": 26
+          },
+          {
+            "query": "free ai for video generation",
+            "value": 23
+          },
+          {
+            "query": "open ai video generation",
+            "value": 10
+          },
+          {
+            "query": "best free ai for video generation",
+            "value": 8
+          },
+          {
+            "query": "which ai is best for video generation",
+            "value": 8
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:19:51.388101+00:00"
+    },
+    {
+      "keyword": "ai voice cloning",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        26,
+        19,
+        30,
+        32,
+        17,
+        30,
+        23,
+        27,
+        17,
+        23,
+        31,
+        21,
+        21,
+        21,
+        18,
+        25,
+        22,
+        23,
+        25,
+        26,
+        24,
+        23,
+        26,
+        23,
+        24,
+        22,
+        54,
+        31,
+        23,
+        32
+      ],
+      "avg_interest": 34.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "protect against ai voice cloning",
+            "value": 1200
+          },
+          {
+            "query": "kikivoice ai voice cloning",
+            "value": 400
+          },
+          {
+            "query": "voice changer",
+            "value": 80
+          },
+          {
+            "query": "voice cloning ai free",
+            "value": 40
+          }
+        ],
+        "top": [
+          {
+            "query": "voice cloning ai free",
+            "value": 100
+          },
+          {
+            "query": "best ai voice cloning",
+            "value": 59
+          },
+          {
+            "query": "elevenlabs",
+            "value": 24
+          },
+          {
+            "query": "elevenlabs ai",
+            "value": 23
+          },
+          {
+            "query": "elevenlabs voice cloning",
+            "value": 23
+          },
+          {
+            "query": "ai voice generator",
+            "value": 18
+          },
+          {
+            "query": "ai voice cloning tool",
+            "value": 16
+          },
+          {
+            "query": "ai voice cloning tools",
+            "value": 12
+          },
+          {
+            "query": "ai voice cloning scam",
+            "value": 12
+          },
+          {
+            "query": "ai voice cloning scams",
+            "value": 9
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:19:56.401251+00:00"
+    },
+    {
+      "keyword": "eu ai act",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        27,
+        35,
+        26,
+        25,
+        12,
+        19,
+        34,
+        29,
+        34,
+        28,
+        26,
+        14,
+        16,
+        31,
+        26,
+        25,
+        26,
+        23,
+        13,
+        15,
+        26,
+        23,
+        21,
+        23,
+        20,
+        10,
+        12,
+        20,
+        19,
+        15
+      ],
+      "avg_interest": 33.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "eu ai act 2026",
+            "value": 100
+          },
+          {
+            "query": "the eu ai act",
+            "value": 100
+          },
+          {
+            "query": "eu ai act pdf",
+            "value": 21
+          },
+          {
+            "query": "article 50 eu ai act",
+            "value": 18
+          },
+          {
+            "query": "eu ai act news",
+            "value": 18
+          },
+          {
+            "query": "eu ai act text",
+            "value": 18
+          },
+          {
+            "query": "eu ai act timeline",
+            "value": 15
+          },
+          {
+            "query": "eu ai act summary",
+            "value": 7
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:20:01.921578+00:00"
+    },
+    {
+      "keyword": "local llm",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        66,
+        59,
+        66,
+        65,
+        53,
+        58,
+        68,
+        61,
+        56,
+        63,
+        67,
+        66,
+        59,
+        69,
+        65,
+        62,
+        60,
+        65,
+        61,
+        60,
+        58,
+        56,
+        54,
+        65,
+        65,
+        65,
+        70,
+        68,
+        68,
+        68
+      ],
+      "avg_interest": 71.3,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "fastflowlm local llm on npu",
+            "value": 8350
+          },
+          {
+            "query": "strata local llm",
+            "value": 5400
+          },
+          {
+            "query": "strata",
+            "value": 4200
+          },
+          {
+            "query": "strata llm",
+            "value": 3050
+          },
+          {
+            "query": "best laptop for work",
+            "value": 2400
+          },
+          {
+            "query": "how to bake a cake",
+            "value": 2350
+          },
+          {
+            "query": "best pizza near me",
+            "value": 2300
+          },
+          {
+            "query": "qwen 3.8",
+            "value": 200
+          },
+          {
+            "query": "qwen 3.8 27b",
+            "value": 190
+          },
+          {
+            "query": "local llm reddit",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "best local llm",
+            "value": 100
+          },
+          {
+            "query": "local ai",
+            "value": 84
+          },
+          {
+            "query": "local llm model",
+            "value": 62
+          },
+          {
+            "query": "run local llm",
+            "value": 46
+          },
+          {
+            "query": "local llm models",
+            "value": 36
+          },
+          {
+            "query": "ollama",
+            "value": 36
+          },
+          {
+            "query": "what is local llm",
+            "value": 33
+          },
+          {
+            "query": "qwen",
+            "value": 32
+          },
+          {
+            "query": "llm studio",
+            "value": 32
+          },
+          {
+            "query": "local llm reddit",
+            "value": 22
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-23T16:20:07.680371+00:00"
+    }
+  ]
+}
