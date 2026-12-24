@@ -1,0 +1,451 @@
+{
+  "category": "ecommerce",
+  "fetch_date": "2026-12-24T16:10:59.115402+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "shopify ecosystem",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avg_interest": 1.1,
+      "peak_interest": 100,
+      "trend_direction": "rising",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:10:38.799245+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        18,
+        7,
+        10,
+        10,
+        8,
+        16,
+        15,
+        16,
+        22,
+        22,
+        8,
+        8,
+        16,
+        16,
+        11,
+        14,
+        18,
+        14,
+        14,
+        18,
+        18,
+        14,
+        11,
+        10,
+        7,
+        8,
+        12,
+        13,
+        18,
+        20
+      ],
+      "avg_interest": 21.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "commerce social u of m",
+            "value": 16700
+          },
+          {
+            "query": "viral tiktok trends",
+            "value": 800
+          },
+          {
+            "query": "ai agents",
+            "value": 180
+          },
+          {
+            "query": "what is social commerce",
+            "value": 120
+          }
+        ],
+        "top": [
+          {
+            "query": "what is social commerce",
+            "value": 100
+          },
+          {
+            "query": "social commerce trends",
+            "value": 57
+          },
+          {
+            "query": "social commerce platform",
+            "value": 21
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 20
+          },
+          {
+            "query": "ai agents",
+            "value": 19
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 18
+          },
+          {
+            "query": "social commerce definition",
+            "value": 18
+          },
+          {
+            "query": "viral tiktok trends",
+            "value": 17
+          },
+          {
+            "query": "commerce social u of m",
+            "value": 1
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:10:44.313954+00:00"
+    },
+    {
+      "keyword": "cross border ecommerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        10,
+        8,
+        9,
+        16,
+        10,
+        9,
+        11,
+        9,
+        6,
+        10,
+        9,
+        10,
+        5,
+        0
+      ],
+      "avg_interest": 4.1,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:10:49.037501+00:00"
+    },
+    {
+      "keyword": "bnpl",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        48,
+        45,
+        48,
+        52,
+        39,
+        44,
+        51,
+        50,
+        51,
+        43,
+        47,
+        32,
+        49,
+        60,
+        44,
+        52,
+        46,
+        48,
+        36,
+        43,
+        58,
+        43,
+        45,
+        43,
+        38,
+        35,
+        42,
+        45,
+        40,
+        44
+      ],
+      "avg_interest": 47.6,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "cpc itd bnpl booking hub location",
+            "value": 17950
+          },
+          {
+            "query": "bnpl ahmedabad post office",
+            "value": 400
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub anna road",
+            "value": 90
+          },
+          {
+            "query": "very bnpl",
+            "value": 60
+          },
+          {
+            "query": "jpmcb bnpl",
+            "value": 60
+          },
+          {
+            "query": "bnpl hub",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "what is bnpl",
+            "value": 100
+          },
+          {
+            "query": "bnpl hub",
+            "value": 68
+          },
+          {
+            "query": "bnpl meaning",
+            "value": 56
+          },
+          {
+            "query": "bnpl payment",
+            "value": 43
+          },
+          {
+            "query": "bnpl shopee",
+            "value": 39
+          },
+          {
+            "query": "bnpl apps",
+            "value": 29
+          },
+          {
+            "query": "bnpl account",
+            "value": 29
+          },
+          {
+            "query": "bnpl loan",
+            "value": 26
+          },
+          {
+            "query": "bnpl malaysia",
+            "value": 26
+          },
+          {
+            "query": "bnpl companies",
+            "value": 21
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:10:54.159508+00:00"
+    },
+    {
+      "keyword": "headless commerce",
+      "category": "ecommerce",
+      "google_category_id": 78,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        41,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        22,
+        15,
+        18,
+        19,
+        17,
+        14,
+        14,
+        29,
+        17,
+        17,
+        16,
+        15,
+        16,
+        11
+      ],
+      "avg_interest": 23.9,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "headless commerce solution",
+            "value": 130
+          },
+          {
+            "query": "what is headless commerce",
+            "value": 120
+          },
+          {
+            "query": "headless commerce companies",
+            "value": 100
+          },
+          {
+            "query": "headless commerce solutions",
+            "value": 100
+          },
+          {
+            "query": "best headless commerce",
+            "value": 90
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 90
+          },
+          {
+            "query": "headless commerce platforms",
+            "value": 70
+          },
+          {
+            "query": "benefits of headless commerce",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "best headless commerce",
+            "value": 100
+          },
+          {
+            "query": "what is headless commerce",
+            "value": 75
+          },
+          {
+            "query": "headless commerce platform",
+            "value": 54
+          },
+          {
+            "query": "headless commerce architecture",
+            "value": 37
+          },
+          {
+            "query": "headless commerce platforms",
+            "value": 23
+          },
+          {
+            "query": "enterprise headless commerce",
+            "value": 17
+          },
+          {
+            "query": "headless commerce solution",
+            "value": 15
+          },
+          {
+            "query": "headless commerce solutions",
+            "value": 13
+          },
+          {
+            "query": "headless commerce companies",
+            "value": 11
+          },
+          {
+            "query": "benefits of headless commerce",
+            "value": 10
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:10:59.115046+00:00"
+    }
+  ]
+}

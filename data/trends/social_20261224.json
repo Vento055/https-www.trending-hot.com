@@ -1,0 +1,599 @@
+{
+  "category": "social",
+  "fetch_date": "2026-12-24T16:11:31.354353+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "tiktok shop",
+      "category": "social",
+      "google_category_id": 81,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        76,
+        71,
+        88,
+        78,
+        72,
+        81,
+        84,
+        78,
+        74,
+        75,
+        73,
+        70,
+        73,
+        72,
+        71,
+        73,
+        74,
+        69,
+        67,
+        71,
+        72,
+        67,
+        71,
+        65,
+        60,
+        60,
+        65,
+        63,
+        61,
+        56
+      ],
+      "avg_interest": 71.9,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "cara cek total belanja di tiktok shop",
+            "value": 3150
+          },
+          {
+            "query": "tiktok shop wrapped",
+            "value": 1200
+          },
+          {
+            "query": "tiktok shop wrapped 2026",
+            "value": 1150
+          },
+          {
+            "query": "is tiktok shop safe to buy from",
+            "value": 180
+          },
+          {
+            "query": "tiktok shop customer service number 24/7",
+            "value": 160
+          },
+          {
+            "query": "cupom frete gratis tiktok shop",
+            "value": 160
+          },
+          {
+            "query": "is tiktok shop legit",
+            "value": 140
+          },
+          {
+            "query": "codigo promocional tiktok shop",
+            "value": 90
+          },
+          {
+            "query": "kode promo tiktok shop hari ini",
+            "value": 80
+          },
+          {
+            "query": "upseller",
+            "value": 70
+          }
+        ],
+        "top": [
+          {
+            "query": "seller tiktok",
+            "value": 100
+          },
+          {
+            "query": "tiktok shop seller",
+            "value": 100
+          },
+          {
+            "query": "tiktok seller shop",
+            "value": 99
+          },
+          {
+            "query": "tiktok shop seller center",
+            "value": 44
+          },
+          {
+            "query": "tiktok seller center",
+            "value": 43
+          },
+          {
+            "query": "what is tiktok shop",
+            "value": 35
+          },
+          {
+            "query": "shopee",
+            "value": 29
+          },
+          {
+            "query": "tiktok shop live",
+            "value": 27
+          },
+          {
+            "query": "tik",
+            "value": 23
+          },
+          {
+            "query": "tiktok shop affiliate",
+            "value": 22
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:11:11.410125+00:00"
+    },
+    {
+      "keyword": "threads app",
+      "category": "social",
+      "google_category_id": 81,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        43,
+        49,
+        45,
+        38,
+        46,
+        41,
+        37,
+        38,
+        48,
+        65,
+        52,
+        45,
+        44,
+        48,
+        37,
+        43,
+        44,
+        44,
+        50,
+        45,
+        45,
+        47,
+        45,
+        47,
+        47,
+        50,
+        48,
+        47,
+        47,
+        49
+      ],
+      "avg_interest": 52.6,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "can you delete threads app without deleting instagram",
+            "value": 1650
+          },
+          {
+            "query": "what is threads app all about",
+            "value": 200
+          },
+          {
+            "query": "threads video downloader app",
+            "value": 170
+          },
+          {
+            "query": "threads video downloader",
+            "value": 170
+          },
+          {
+            "query": "threads downloader app",
+            "value": 150
+          },
+          {
+            "query": "who owns threads app",
+            "value": 140
+          },
+          {
+            "query": "threads download video app",
+            "value": 60
+          },
+          {
+            "query": "threads video download",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "threads download",
+            "value": 100
+          },
+          {
+            "query": "threads download app",
+            "value": 99
+          },
+          {
+            "query": "what is threads app",
+            "value": 86
+          },
+          {
+            "query": "what is threads",
+            "value": 86
+          },
+          {
+            "query": "instagram threads app",
+            "value": 65
+          },
+          {
+            "query": "threads download video app",
+            "value": 59
+          },
+          {
+            "query": "threads video download",
+            "value": 59
+          },
+          {
+            "query": "what is the app threads",
+            "value": 36
+          },
+          {
+            "query": "threads downloader app",
+            "value": 31
+          },
+          {
+            "query": "threads video downloader app",
+            "value": 21
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:11:16.603094+00:00"
+    },
+    {
+      "keyword": "mastodon",
+      "category": "social",
+      "google_category_id": 81,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        76,
+        58,
+        63,
+        49,
+        52,
+        52,
+        47,
+        45,
+        59,
+        75,
+        56,
+        51,
+        71,
+        56,
+        56,
+        62,
+        48,
+        51,
+        48,
+        42,
+        45,
+        43,
+        44,
+        43,
+        43,
+        46,
+        40,
+        42,
+        41,
+        34
+      ],
+      "avg_interest": 52.0,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "mastodon bone dust vinyl",
+            "value": 13800
+          },
+          {
+            "query": "mastodon helsinki",
+            "value": 350
+          },
+          {
+            "query": "mastodon brno",
+            "value": 350
+          },
+          {
+            "query": "blood and thunder mastodon",
+            "value": 190
+          },
+          {
+            "query": "rick owens mastodon",
+            "value": 100
+          },
+          {
+            "query": "mastodon albums ranked",
+            "value": 70
+          },
+          {
+            "query": "mammoth vs mastodon",
+            "value": 60
+          },
+          {
+            "query": "substack",
+            "value": 60
+          },
+          {
+            "query": "manitou mastodon",
+            "value": 60
+          },
+          {
+            "query": "woolly mammoth vs mastodon",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "mastodon animal",
+            "value": 100
+          },
+          {
+            "query": "mastodon social",
+            "value": 95
+          },
+          {
+            "query": "what is mastodon",
+            "value": 77
+          },
+          {
+            "query": "mastodon band",
+            "value": 73
+          },
+          {
+            "query": "bluesky",
+            "value": 54
+          },
+          {
+            "query": "mastodon tour",
+            "value": 41
+          },
+          {
+            "query": "what is a mastodon",
+            "value": 34
+          },
+          {
+            "query": "mastodon app",
+            "value": 33
+          },
+          {
+            "query": "mastodon meaning",
+            "value": 32
+          },
+          {
+            "query": "mastodon marrow deep",
+            "value": 30
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:11:21.873914+00:00"
+    },
+    {
+      "keyword": "social commerce",
+      "category": "social",
+      "google_category_id": 81,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        18,
+        7,
+        10,
+        10,
+        8,
+        16,
+        15,
+        16,
+        22,
+        22,
+        8,
+        8,
+        16,
+        16,
+        11,
+        14,
+        18,
+        14,
+        14,
+        18,
+        18,
+        14,
+        11,
+        10,
+        7,
+        8,
+        12,
+        13,
+        18,
+        20
+      ],
+      "avg_interest": 21.4,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "commerce social u of m",
+            "value": 16700
+          },
+          {
+            "query": "viral tiktok trends",
+            "value": 800
+          },
+          {
+            "query": "ai agents",
+            "value": 180
+          },
+          {
+            "query": "what is social commerce",
+            "value": 120
+          }
+        ],
+        "top": [
+          {
+            "query": "what is social commerce",
+            "value": 100
+          },
+          {
+            "query": "social commerce trends",
+            "value": 57
+          },
+          {
+            "query": "social commerce platform",
+            "value": 21
+          },
+          {
+            "query": "social commerce meaning",
+            "value": 20
+          },
+          {
+            "query": "ai agents",
+            "value": 19
+          },
+          {
+            "query": "social commerce platforms",
+            "value": 18
+          },
+          {
+            "query": "social commerce definition",
+            "value": 18
+          },
+          {
+            "query": "viral tiktok trends",
+            "value": 17
+          },
+          {
+            "query": "commerce social u of m",
+            "value": 1
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:11:26.122102+00:00"
+    },
+    {
+      "keyword": "ai content creation",
+      "category": "social",
+      "google_category_id": 81,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        39,
+        42,
+        30,
+        27,
+        32,
+        34,
+        41,
+        39,
+        29,
+        35,
+        41,
+        30,
+        48,
+        38,
+        29,
+        38,
+        36,
+        33,
+        31,
+        35,
+        34,
+        35,
+        33,
+        32,
+        32,
+        38,
+        36,
+        37,
+        38,
+        50
+      ],
+      "avg_interest": 48.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "compare the best ai video platforms for social media content creation",
+            "value": 58150
+          },
+          {
+            "query": "adobe essentials of generative ai content creation",
+            "value": 24200
+          },
+          {
+            "query": "ai tool for content creation",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "ai for content creation",
+            "value": 100
+          },
+          {
+            "query": "ai content creation tools",
+            "value": 35
+          },
+          {
+            "query": "ai tools for content creation",
+            "value": 27
+          },
+          {
+            "query": "generative ai content creation",
+            "value": 17
+          },
+          {
+            "query": "ai for social media content creation",
+            "value": 14
+          },
+          {
+            "query": "best ai tools for content creation",
+            "value": 13
+          },
+          {
+            "query": "ai tool for content creation",
+            "value": 13
+          },
+          {
+            "query": "ai content creation platform",
+            "value": 13
+          },
+          {
+            "query": "ai content creation course",
+            "value": 7
+          },
+          {
+            "query": "free ai tools for content creation",
+            "value": 4
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-24T16:11:31.354018+00:00"
+    }
+  ]
+}
