@@ -1,0 +1,538 @@
+{
+  "category": "ai",
+  "fetch_date": "2026-12-25T16:16:36.210206+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "ai coding agents",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        33,
+        53,
+        33,
+        56,
+        60,
+        27,
+        20,
+        38,
+        37,
+        42,
+        36,
+        33,
+        43,
+        39,
+        44,
+        34,
+        33,
+        33,
+        39,
+        38,
+        41,
+        45,
+        43,
+        43,
+        45,
+        50,
+        60,
+        54,
+        41,
+        42
+      ],
+      "avg_interest": 43.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "byteask c++ ai coding agents",
+            "value": 3150
+          }
+        ],
+        "top": [
+          {
+            "query": "best ai coding agents",
+            "value": 100
+          },
+          {
+            "query": "best coding agents",
+            "value": 100
+          },
+          {
+            "query": "byteask c++ ai coding agents",
+            "value": 3
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-25T16:16:12.049874+00:00"
+    },
+    {
+      "keyword": "ai video generation",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        33,
+        32,
+        35,
+        31,
+        36,
+        33,
+        34,
+        36,
+        38,
+        30,
+        32,
+        32,
+        33,
+        40,
+        36,
+        32,
+        33,
+        33,
+        31,
+        36,
+        36,
+        37,
+        39,
+        40,
+        42,
+        47,
+        41,
+        52,
+        41,
+        42
+      ],
+      "avg_interest": 45.0,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "best time to visit maldives",
+            "value": 17400
+          },
+          {
+            "query": "cheapest flights to tokyo",
+            "value": 2250
+          },
+          {
+            "query": "how to bake a cake",
+            "value": 1850
+          },
+          {
+            "query": "how to make sushi",
+            "value": 1550
+          },
+          {
+            "query": "which ai is best for video generation",
+            "value": 250
+          },
+          {
+            "query": "ai video generator",
+            "value": 90
+          },
+          {
+            "query": "claude video generation",
+            "value": 90
+          },
+          {
+            "query": "best ai for video generation",
+            "value": 60
+          },
+          {
+            "query": "ai for video generation",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "ai for video generation",
+            "value": 100
+          },
+          {
+            "query": "best ai video generation",
+            "value": 61
+          },
+          {
+            "query": "free ai video generation",
+            "value": 59
+          },
+          {
+            "query": "best ai for video generation",
+            "value": 38
+          },
+          {
+            "query": "ai video generation tools",
+            "value": 25
+          },
+          {
+            "query": "ai video generator",
+            "value": 21
+          },
+          {
+            "query": "gemini video generation",
+            "value": 15
+          },
+          {
+            "query": "claude video generation",
+            "value": 10
+          },
+          {
+            "query": "open ai video generation",
+            "value": 10
+          },
+          {
+            "query": "google flow",
+            "value": 9
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-25T16:16:19.040116+00:00"
+    },
+    {
+      "keyword": "ai voice cloning",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        30,
+        27,
+        20,
+        41,
+        21,
+        28,
+        19,
+        31,
+        29,
+        20,
+        29,
+        25,
+        28,
+        30,
+        23,
+        25,
+        27,
+        27,
+        26,
+        26,
+        28,
+        26,
+        26,
+        24,
+        61,
+        34,
+        24,
+        32,
+        26,
+        28
+      ],
+      "avg_interest": 36.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "protect against ai voice cloning",
+            "value": 79400
+          },
+          {
+            "query": "kikivoice ai voice cloning",
+            "value": 350
+          },
+          {
+            "query": "sarvam ai",
+            "value": 350
+          },
+          {
+            "query": "clone voice ai free",
+            "value": 110
+          },
+          {
+            "query": "ai voice cloning free",
+            "value": 70
+          },
+          {
+            "query": "voice cloning free",
+            "value": 70
+          },
+          {
+            "query": "voice cloning ai free",
+            "value": 70
+          },
+          {
+            "query": "voice clone ai",
+            "value": 60
+          },
+          {
+            "query": "ai voice cloning online free",
+            "value": 60
+          },
+          {
+            "query": "clone voice",
+            "value": 60
+          }
+        ],
+        "top": [
+          {
+            "query": "ai voice cloning free",
+            "value": 100
+          },
+          {
+            "query": "voice cloning free",
+            "value": 100
+          },
+          {
+            "query": "voice cloning ai free",
+            "value": 100
+          },
+          {
+            "query": "best ai voice cloning",
+            "value": 56
+          },
+          {
+            "query": "clone voice",
+            "value": 22
+          },
+          {
+            "query": "voice clone ai",
+            "value": 22
+          },
+          {
+            "query": "elevenlabs voice cloning",
+            "value": 22
+          },
+          {
+            "query": "elevenlabs",
+            "value": 22
+          },
+          {
+            "query": "elevenlabs ai",
+            "value": 21
+          },
+          {
+            "query": "ai voice generator",
+            "value": 17
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-25T16:16:24.633234+00:00"
+    },
+    {
+      "keyword": "eu ai act",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        28,
+        24,
+        12,
+        20,
+        37,
+        30,
+        36,
+        30,
+        26,
+        14,
+        19,
+        30,
+        31,
+        25,
+        25,
+        24,
+        13,
+        15,
+        26,
+        24,
+        22,
+        24,
+        20,
+        10,
+        12,
+        20,
+        19,
+        14,
+        10,
+        9
+      ],
+      "avg_interest": 32.2,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "the eu ai act",
+            "value": 100
+          },
+          {
+            "query": "eu ai act 2026",
+            "value": 99
+          },
+          {
+            "query": "eu ai act pdf",
+            "value": 20
+          },
+          {
+            "query": "article 50 eu ai act",
+            "value": 18
+          },
+          {
+            "query": "eu ai act news",
+            "value": 18
+          },
+          {
+            "query": "eu ai act text",
+            "value": 17
+          },
+          {
+            "query": "eu ai act timeline",
+            "value": 14
+          },
+          {
+            "query": "eu ai act summary",
+            "value": 7
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-25T16:16:30.383502+00:00"
+    },
+    {
+      "keyword": "local llm",
+      "category": "ai",
+      "google_category_id": 5,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        70,
+        63,
+        52,
+        59,
+        71,
+        61,
+        59,
+        63,
+        68,
+        67,
+        61,
+        68,
+        65,
+        68,
+        63,
+        65,
+        62,
+        61,
+        60,
+        56,
+        60,
+        61,
+        66,
+        64,
+        70,
+        71,
+        65,
+        65,
+        63,
+        60
+      ],
+      "avg_interest": 70.7,
+      "peak_interest": 100,
+      "trend_direction": "declining",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "strata local llm",
+            "value": 9300
+          },
+          {
+            "query": "fastflowlm local llm on npu",
+            "value": 8500
+          },
+          {
+            "query": "strata",
+            "value": 4000
+          },
+          {
+            "query": "strata llm",
+            "value": 3700
+          },
+          {
+            "query": "unsloth",
+            "value": 120
+          },
+          {
+            "query": "reddit local llm",
+            "value": 60
+          },
+          {
+            "query": "local llm for coding",
+            "value": 60
+          },
+          {
+            "query": "best local llm for coding",
+            "value": 50
+          }
+        ],
+        "top": [
+          {
+            "query": "best local llm",
+            "value": 100
+          },
+          {
+            "query": "local llm model",
+            "value": 58
+          },
+          {
+            "query": "run local llm",
+            "value": 42
+          },
+          {
+            "query": "local llm models",
+            "value": 34
+          },
+          {
+            "query": "what is local llm",
+            "value": 30
+          },
+          {
+            "query": "reddit local llm",
+            "value": 20
+          },
+          {
+            "query": "local llm for coding",
+            "value": 20
+          },
+          {
+            "query": "what is a local llm",
+            "value": 16
+          },
+          {
+            "query": "best local coding llm",
+            "value": 14
+          },
+          {
+            "query": "best local llm models",
+            "value": 13
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-25T16:16:36.209870+00:00"
+    }
+  ]
+}
