@@ -1,0 +1,313 @@
+{
+  "category": "health",
+  "fetch_date": "2026-12-26T15:35:11.066460+00:00",
+  "total_keywords": 5,
+  "source": "google_trends",
+  "data": [
+    {
+      "keyword": "nano hydroxyapatite",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        69,
+        55,
+        54,
+        67,
+        63,
+        46,
+        60,
+        69,
+        72,
+        66,
+        59,
+        53,
+        44,
+        72,
+        53,
+        56,
+        63,
+        70,
+        59,
+        63,
+        64,
+        62,
+        65,
+        66,
+        60,
+        59,
+        60,
+        60,
+        47,
+        49
+      ],
+      "avg_interest": 61.2,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "nano hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "hydroxyapatite toothpaste",
+            "value": 100
+          },
+          {
+            "query": "toothpaste",
+            "value": 100
+          },
+          {
+            "query": "boka nano hydroxyapatite toothpaste",
+            "value": 15
+          },
+          {
+            "query": "best nano hydroxyapatite toothpaste",
+            "value": 10
+          },
+          {
+            "query": "what is nano hydroxyapatite",
+            "value": 10
+          },
+          {
+            "query": "10 nano hydroxyapatite",
+            "value": 6
+          },
+          {
+            "query": "10 nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "mouthology nano hydroxyapatite toothpaste",
+            "value": 5
+          },
+          {
+            "query": "fluoride vs nano hydroxyapatite",
+            "value": 4
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-26T15:34:52.770757+00:00"
+    },
+    {
+      "keyword": "beet gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        0,
+        0,
+        49,
+        59,
+        0,
+        64,
+        0,
+        0,
+        100,
+        72,
+        46,
+        0,
+        43,
+        58,
+        47,
+        45,
+        42,
+        44,
+        52,
+        50,
+        51,
+        45,
+        43,
+        49,
+        42,
+        40,
+        40,
+        47,
+        27,
+        42
+      ],
+      "avg_interest": 38.6,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [],
+        "top": [
+          {
+            "query": "beet root gummies",
+            "value": 100
+          },
+          {
+            "query": "beet gummies benefits",
+            "value": 19
+          },
+          {
+            "query": "beet root gummies benefits",
+            "value": 14
+          },
+          {
+            "query": "goli beet gummies",
+            "value": 9
+          },
+          {
+            "query": "beet gummies for blood pressure",
+            "value": 5
+          },
+          {
+            "query": "super beet gummies",
+            "value": 4
+          },
+          {
+            "query": "beet gummies walmart",
+            "value": 3
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-26T15:34:57.239543+00:00"
+    },
+    {
+      "keyword": "toe spacers",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [
+        68,
+        63,
+        51,
+        57,
+        53,
+        44,
+        57,
+        65,
+        66,
+        43,
+        55,
+        66,
+        49,
+        63,
+        36,
+        56,
+        65,
+        62,
+        55,
+        72,
+        64,
+        67,
+        60,
+        70,
+        59,
+        63,
+        62,
+        56,
+        58,
+        58
+      ],
+      "avg_interest": 61.2,
+      "peak_interest": 100,
+      "trend_direction": "stable",
+      "data_points": 92,
+      "related_queries": {
+        "rising": [
+          {
+            "query": "squat university toe spacers",
+            "value": 1950
+          },
+          {
+            "query": "pedicure toe spacers",
+            "value": 200
+          }
+        ],
+        "top": [
+          {
+            "query": "bunions",
+            "value": 100
+          },
+          {
+            "query": "best toe spacers",
+            "value": 78
+          },
+          {
+            "query": "toe spacers for bunions",
+            "value": 74
+          },
+          {
+            "query": "bunion",
+            "value": 66
+          },
+          {
+            "query": "bunion toe spacers",
+            "value": 66
+          },
+          {
+            "query": "toe spacers benefits",
+            "value": 53
+          },
+          {
+            "query": "correct toe spacers",
+            "value": 48
+          },
+          {
+            "query": "amazon toe spacers",
+            "value": 48
+          },
+          {
+            "query": "silicone toe spacers",
+            "value": 47
+          },
+          {
+            "query": "toe separators",
+            "value": 44
+          }
+        ]
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-26T15:35:01.790015+00:00"
+    },
+    {
+      "keyword": "magnesium spray",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-26T15:35:06.251027+00:00"
+    },
+    {
+      "keyword": "creatine gummies",
+      "category": "health",
+      "google_category_id": 45,
+      "geo": "global",
+      "timeframe": "today 3-m",
+      "interest_values": [],
+      "avg_interest": 0,
+      "peak_interest": 0,
+      "trend_direction": "error",
+      "data_points": 0,
+      "error": "The request failed: Google returned a response with code 429",
+      "related_queries": {
+        "rising": [],
+        "top": []
+      },
+      "source": "google_trends",
+      "fetched_at": "2026-12-26T15:35:11.066078+00:00"
+    }
+  ]
+}
